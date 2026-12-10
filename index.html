@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DalamanRenew</title>
+<meta name="claude:search" content="A trilingual website (English, Turkish, Russian) for a renovation and home-maintenance company in Dalaman on Turkey's Turquoise Coast. Visitors switch language, browse twelve services from painting and plasterboard to pools, heating and ironwork, read how jobs run for owners living abroad, and prepare a WhatsApp quote request. Bright Aegean look with an illustrated villa being repainted beside its pool.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a local trade business site, warm, trustworthy, plain-spoken
+   IDEA a freshly repainted whitewashed villa on the Göcek–Dalaman coast, half done, roller mid-stroke
+   PICTURE full-bleed coastal scene: mountains, sea, gulet, villa half old/half renewed, pool, bougainvillea, palm
+   COLOUR white ground, Aegean teal fields (dominant), stone sand (support), bougainvillea magenta (accent)
+   TYPE Manrope 800 display + Inter text (both cover Turkish and Cyrillic)
+   LAYOUT title across the top with trust list at right, scene full width beneath; phone: title, scene, buttons, list */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1719);--ink:light-dark(#13222a,#e8f1f2);--mute:light-dark(#4b5d64,#a7b9bd);--line:light-dark(#dde5e6,#24373b);--teal:light-dark(#0b6b75,#0c3f46);--teal2:light-dark(#0e7c86,#3fb6bf);--sand:light-dark(#f3eee5,#14211f);--bou:light-dark(#c2185b,#ff5c9a);--onbou:light-dark(#fff,#1a0710);--card:light-dark(#fff,#132326);
+--sky1:light-dark(#b9e4ee,#061923);--sky2:light-dark(#fdf1dc,#1a3b4b);--sun:light-dark(#ffcf6b,#efe8d4);--m1:light-dark(#a3c6ca,#1c3944);--m2:light-dark(#4f8a6a,#16322a);--pine:light-dark(#2f6b4c,#10291f);--pineS:light-dark(#23563b,#0a1d16);--trunk:light-dark(#6b4a32,#3a2a1e);--sea:light-dark(#1597a3,#0d4f5a);--glint:light-dark(#e8fbff,#5fa7b0);--gnd:light-dark(#e9e0cf,#1c2a2b);--wall:light-dark(#fff,#dfe6e8);--wallS:light-dark(#dbe4e7,#98aab0);--old:light-dark(#d8c9ae,#857d6c);--crack:light-dark(#9a8668,#4f4a3e);--glass:light-dark(#a9dbe4,#ffcf6e);--shut:light-dark(#0e7c86,#2b8f99);--shutO:light-dark(#93aaa7,#5a6c6d);--wood:light-dark(#8a5a3a,#6a4a32);--bou2:light-dark(#e2588f,#a3245a);--pool1:light-dark(#4fd0dc,#1c8792);--pool2:light-dark(#0e8a99,#0b4b56);--palm:light-dark(#3d7d4f,#1f4c33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.6vw,42px)}h3{font-size:20px;letter-spacing:-.01em}
+p{margin:0}a{color:inherit}
+.band{padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px Inter,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn:focus-visible,button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--teal2);outline-offset:2px}
+.pri{background:var(--bou);color:var(--onbou)}.pri:hover{filter:brightness(1.08)}
+.sec{border-color:currentColor;background:transparent;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 20px Manrope,sans-serif;letter-spacing:-.02em}
+.logo b{color:var(--teal2)}
+.links{display:flex;gap:22px;margin-inline-start:auto}
+.links a{text-decoration:none;color:var(--mute);font-weight:600;font-size:15px;padding:10px 0}
+.links a:hover{color:var(--ink)}
+.lang{display:flex;border:1.5px solid var(--line);border-radius:999px;padding:3px}
+.lang button{font:600 14px Inter,sans-serif;min-width:44px;min-height:38px;border:0;border-radius:999px;background:none;color:var(--mute);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--teal);color:#fff}
+.nav .pri{min-height:44px;padding:0 18px;font-size:15px}
+@media(max-width:960px){.links{display:none}.lang{margin-inline-start:auto}}
+@media(max-width:520px){.nav .pri span{display:none}.nav .pri{padding:0 13px}.logo{font-size:18px}}
+</style>
+<header class="nav band" style="padding-block:0">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="DalamanRenew">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M4 16 17 5l13 11v13H4z" fill="var(--teal2)"/><path d="M4 24c3 3 6 3 9 0s6 3 9 0 6 3 8 1v4H4z" fill="var(--bou)"/><rect x="14" y="15" width="6" height="6" rx="1" fill="var(--bg)"/></svg>
+      <span>Dalaman<b>Renew</b></span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#services" data-t="nav1">Services</a>
+      <a href="#how" data-t="nav2">How it works</a>
+      <a href="#areas" data-t="nav3">Areas</a>
+      <a href="#faq" data-t="nav4">FAQ</a>
+      <a href="#contact" data-t="nav5">Contact</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-l="en" aria-pressed="true">EN</button>
+      <button type="button" data-l="tr" aria-pressed="false">TR</button>
+      <button type="button" data-l="ru" aria-pressed="false">RU</button>
+    </div>
+    <a class="btn pri wa" href="#contact"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 13.9c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg><span data-t="navq">Get a quote</span></a>
+  </div>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-areas:"hd tr" "ct tr" "sc sc";gap:24px 56px;padding-bottom:0}
+.hd{grid-area:hd}.ct{grid-area:ct;display:flex;flex-wrap:wrap;gap:12px;align-self:start}.trust{grid-area:tr}.scene{grid-area:sc}
+.hero h1{font-size:clamp(36px,5.2vw,64px);max-width:15ch}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--mute);margin-top:18px;max-width:58ch}
+.trust{list-style:none;margin:0;padding:0;align-self:end;display:grid;gap:2px}
+.trust li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);font-weight:600}
+.trust li:last-child{border-bottom:0}
+.trust svg{flex:none;margin-top:2px}
+.scene{position:relative;height:clamp(250px,36vw,470px);margin-inline:calc(-1*max(5vw,16px));margin-top:8px}
+.scene svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+#roller{animation:roll 4.5s ease-in-out infinite}
+@keyframes roll{0%,100%{transform:translateY(0)}50%{transform:translateY(-58px)}}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"hd" "sc" "ct" "tr";gap:20px}.scene{margin-top:0}.trust{padding-bottom:8px}}
+</style>
+<section class="band" id="top" style="padding-top:clamp(28px,4vw,56px)">
+  <div class="wrap hero">
+    <div class="hd">
+      <h1 data-t="h1">Your Turquoise Coast home, repaired and renewed</h1>
+      <p class="lead" data-t="lead">One team for painting, pools, kitchens, plumbing, heating, windows and gardens across Dalaman, Göcek, Fethiye and Dalyan.</p>
+    </div>
+    <div class="ct">
+      <a class="btn pri wa" href="#contact" data-t="cta1">Free quote on WhatsApp</a>
+      <a class="btn sec" href="#services" data-t="cta2">See all services</a>
+    </div>
+    <ul class="trust">
+      <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--teal2)" stroke-width="2.4" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg><span data-t="t1">English-speaking project manager</span></li>
+      <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--teal2)" stroke-width="2.4" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg><span data-t="t2">Written, itemised quote before work starts</span></li>
+      <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--teal2)" stroke-width="2.4" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg><span data-t="t3">Photo updates while you're in the UK</span></li>
+      <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--teal2)" stroke-width="2.4" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg><span data-t="t4">One contact for every trade</span></li>
+    </ul>
+    <div class="scene" aria-hidden="true">
+      <svg viewBox="0 0 1200 460" preserveAspectRatio="xMidYMax slice">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--sky1)"/><stop offset="1" style="stop-color:var(--sky2)"/></linearGradient>
+          <linearGradient id="pl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--pool1)"/><stop offset="1" style="stop-color:var(--pool2)"/></linearGradient>
+          <symbol id="pine" viewBox="0 0 40 90"><path d="M20 0 36 40h-8l12 30H0l12-30H4z" style="fill:var(--pine)"/><path d="M20 0 36 40h-8l12 30H20z" style="fill:var(--pineS)"/><rect x="18" y="70" width="4" height="20" style="fill:var(--trunk)"/></symbol>
+        </defs>
+        <rect width="1200" height="460" fill="url(#sky)"/>
+        <circle cx="965" cy="100" r="44" style="fill:var(--sun)"/>
+        <path d="M0 240C80 200 140 168 220 186s120-40 210-48 130 52 220 46 150-56 250-46 160 60 300 44V300H0Z" style="fill:var(--m1)"/>
+        <rect y="250" width="1200" height="90" style="fill:var(--sea)"/>
+        <g style="stroke:var(--glint)" stroke-width="2" stroke-linecap="round" opacity=".7"><path d="M470 270h40M700 282h28M860 266h50M980 290h30M560 300h24"/></g>
+        <g transform="translate(150 0)"><path d="M0 292h96l-12 13H12z" style="fill:var(--wall)"/><path d="M44 292V236" style="stroke:var(--trunk)" stroke-width="3"/><path d="M47 240l28 46H47zM41 246l-24 40h24z" style="fill:var(--wall)" opacity=".95"/></g>
+        <path d="M0 296c60-30 140-38 230-14 60 16 100 34 130 58H0Z" style="fill:var(--m2)"/>
+        <use href="#pine" x="30" y="236" width="40" height="90"/><use href="#pine" x="90" y="250" width="34" height="76"/><use href="#pine" x="150" y="262" width="30" height="66"/><use href="#pine" x="205" y="272" width="26" height="58"/>
+        <path d="M900 300c80-24 180-30 300-14v54H900Z" style="fill:var(--m2)"/>
+        <use href="#pine" x="1090" y="236" width="40" height="90"/><use href="#pine" x="1150" y="244" width="36" height="80"/>
+        <rect y="335" width="1200" height="125" style="fill:var(--gnd)"/>
+        <path d="M410 342h440l60 18H430z" style="fill:var(--crack)" opacity=".25"/>
+        <rect x="398" y="176" width="404" height="16" style="fill:var(--wall)"/>
+        <path d="M802 176 862 190v14l-60-12z" style="fill:var(--wallS)"/>
+        <rect x="600" y="192" width="202" height="150" style="fill:var(--old)"/>
+        <path d="M790 192 850 204v134l-60 4z" style="fill:var(--wallS)"/>
+        <path d="M410 192h194c-8 30 6 60-2 92-4 20 6 38 0 58H410z" style="fill:var(--wall)"/>
+        <g style="stroke:var(--crack)" stroke-width="2" fill="none"><path d="M650 208l8 14-5 10 9 16M760 296l-6 12 8 10"/></g>
+        <ellipse cx="700" cy="320" rx="40" ry="10" style="fill:var(--crack)" opacity=".3"/>
+        <g><rect x="436" y="212" width="46" height="46" style="fill:var(--glass)"/><rect x="420" y="212" width="14" height="46" style="fill:var(--shut)"/><rect x="484" y="212" width="14" height="46" style="fill:var(--shut)"/></g>
+        <g><rect x="532" y="212" width="46" height="46" style="fill:var(--glass)"/><rect x="516" y="212" width="14" height="46" style="fill:var(--shut)"/></g>
+        <g><rect x="648" y="212" width="46" height="46" style="fill:var(--glass)" opacity=".8"/><rect x="632" y="212" width="14" height="46" style="fill:var(--shutO)"/><rect x="696" y="212" width="14" height="46" style="fill:var(--shutO)"/></g>
+        <g><rect x="738" y="212" width="40" height="46" style="fill:var(--glass)" opacity=".8"/><rect x="722" y="212" width="14" height="46" style="fill:var(--shutO)"/></g>
+        <rect x="470" y="272" width="56" height="70" style="fill:var(--shut)"/><rect x="474" y="276" width="22" height="62" style="fill:var(--glass)" opacity=".5"/>
+        <rect x="650" y="276" width="110" height="52" style="fill:var(--glass)" opacity=".8"/><path d="M705 276v52" style="stroke:var(--shutO)" stroke-width="4"/>
+        <g style="fill:var(--wood)"><rect x="300" y="240" width="122" height="8"/><rect x="306" y="248" width="8" height="94"/><rect x="398" y="248" width="8" height="94"/></g>
+        <g style="fill:var(--bou)"><circle cx="300" cy="236" r="15"/><circle cx="322" cy="228" r="13"/><circle cx="344" cy="238" r="12"/><circle cx="314" cy="252" r="11"/><circle cx="300" cy="270" r="10"/><circle cx="306" cy="292" r="9"/><circle cx="392" cy="232" r="12"/><circle cx="410" cy="242" r="10"/></g>
+        <g style="fill:var(--bou2)"><circle cx="330" cy="240" r="8"/><circle cx="296" cy="252" r="8"/><circle cx="380" cy="238" r="8"/><circle cx="302" cy="282" r="6"/><circle cx="362" cy="232" r="7"/></g>
+        <g id="roller"><path d="M612 300 650 470" style="stroke:var(--trunk)" stroke-width="5" stroke-linecap="round"/><path d="M612 300v-14h-14" style="stroke:var(--ink)" stroke-width="3" fill="none"/><rect x="588" y="262" width="20" height="48" rx="8" style="fill:var(--wall);stroke:var(--wallS)" stroke-width="2"/></g>
+        <path d="M330 372h552l50 64H280z" style="fill:var(--wall)"/>
+        <path d="M345 378h522l40 52H302z" fill="url(#pl)"/>
+        <g style="stroke:var(--glint)" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".8"><path d="M380 396q20-6 40 0t40 0M560 410q20-6 40 0t40 0M720 392q20-6 40 0t40 0M440 420q16-5 32 0"/></g>
+        <path d="M1002 452c-12-60-6-120 28-180" style="stroke:var(--trunk)" stroke-width="12" fill="none" stroke-linecap="round"/>
+        <g style="fill:var(--palm)"><ellipse cx="995" cy="268" rx="50" ry="11" transform="rotate(18 1030 272)"/><ellipse cx="1065" cy="268" rx="50" ry="11" transform="rotate(-20 1030 272)"/><ellipse cx="1010" cy="250" rx="42" ry="10" transform="rotate(-40 1030 272)"/><ellipse cx="1052" cy="250" rx="42" ry="10" transform="rotate(42 1030 272)"/><ellipse cx="1030" cy="244" rx="10" ry="34"/></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<style>
+.svc{background:var(--sand)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 56px;align-items:end;margin-bottom:36px}
+.head p{color:var(--mute);font-size:17px;max-width:60ch}
+.groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.grp{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 24px 8px}
+.grp h3{color:var(--teal2);margin-bottom:8px}
+.grp ul{list-style:none;margin:0;padding:0}
+.grp li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:16px 0;border-top:1px solid var(--line)}
+.grp li:first-child{border-top:0}
+.ic{width:44px;height:44px;border-radius:12px;background:color-mix(in srgb,var(--teal2) 14%,transparent);display:grid;place-items:center;color:var(--teal2)}
+.grp b{display:block;font:800 17px Manrope,sans-serif}
+.grp span{color:var(--mute);font-size:15px}
+@media(max-width:980px){.groups{grid-template-columns:minmax(0,1fr)}.head{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band svc" id="services">
+  <div class="wrap">
+    <div class="head">
+      <h2 data-t="svc_h">Everything your house needs, from one team</h2>
+      <p data-t="svc_p">No more chasing a painter, a plumber and a pool man separately. Tell us the job, we bring the right people and stay responsible for the result.</p>
+    </div>
+    <div class="groups">
+      <div class="grp"><h3 data-t="g1">Inside the house</h3><ul id="g0"></ul></div>
+      <div class="grp"><h3 data-t="g2">Water, heat and windows</h3><ul id="g1"></ul></div>
+      <div class="grp"><h3 data-t="g3">Pool, garden and outside</h3><ul id="g2"></ul></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.how{background:var(--teal);color:#fff}
+.how .head p{color:#d4ecee}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;counter-reset:s}
+.steps li{counter-increment:s;border-top:2px solid rgba(255,255,255,.35);padding-top:18px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--bou);color:var(--onbou);font:800 18px Manrope,sans-serif;margin:-39px 0 16px}
+.steps h3{margin-bottom:8px}
+.steps p,.pk p{color:#d4ecee;font-size:15.5px}
+.pkw{margin-top:56px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:28px;align-items:start}
+.pks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pk{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:20px}
+.pk h3{font-size:18px;margin-bottom:6px}
+@media(max-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.pkw{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.steps,.pks{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band how" id="how">
+  <div class="wrap">
+    <div class="head">
+      <h2 data-t="how_h">Living in the UK? We run the job for you</h2>
+      <p data-t="how_p">Many owners here spend part of the year abroad. The whole process works without you being in Turkey.</p>
+    </div>
+    <ol class="steps">
+      <li><h3 data-t="s1h">Send photos or start a video call</h3><p data-t="s1p">Show us the problem from your phone. We tell you straight away whether it's a quick fix or a bigger job.</p></li>
+      <li><h3 data-t="s2h">Site visit and written quote</h3><p data-t="s2p">We visit, measure and send a clear itemised quote in English, in pounds, euros or lira.</p></li>
+      <li><h3 data-t="s3h">Work with weekly updates</h3><p data-t="s3p">Photos and short videos of progress on WhatsApp. Any change to the job is agreed with you in writing first.</p></li>
+      <li><h3 data-t="s4h">Handover and snag check</h3><p data-t="s4p">We walk you through the finished work on video, fix any snags and leave the house clean.</p></li>
+    </ol>
+    <div class="pkw">
+      <h2 style="font-size:clamp(24px,2.6vw,32px)" data-t="pk_h">Seasonal care for holiday homes</h2>
+      <div class="pks">
+        <div class="pk"><h3 data-t="pk1h">Before the season</h3><p data-t="pk1p">Touch-up painting, pool start-up, garden tidy and a full check before you or your guests arrive.</p></div>
+        <div class="pk"><h3 data-t="pk2h">Monthly pool and garden</h3><p data-t="pk2p">Pool cleaning and water balance, watering, pruning and lawn care on a regular visit.</p></div>
+        <div class="pk"><h3 data-t="pk3h">Winter checks</h3><p data-t="pk3p">Damp and leak checks, a heating test, and shutters and storm damage looked at after heavy rain.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.route{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(10,minmax(0,1fr))}
+.route li{position:relative;padding:30px 6px 0 0;border-top:3px solid var(--teal2);font-weight:600;font-size:15px;line-height:1.3}
+.route li::before{content:"";position:absolute;top:-10px;left:0;width:17px;height:17px;border-radius:50%;background:var(--bg);border:3px solid var(--teal2)}
+.route li.b::before{background:var(--bou);border-color:var(--bou);width:23px;height:23px;top:-13px}
+.route li.b{font:800 18px Manrope,sans-serif}
+.route small{display:block;font:600 13px Inter,sans-serif;color:var(--bou)}
+@media(max-width:1000px){.route{grid-template-columns:repeat(5,minmax(0,1fr));row-gap:34px}}
+@media(max-width:560px){.route{grid-template-columns:minmax(0,1fr);row-gap:0;border-left:3px solid var(--teal2);margin-left:10px}.route li{border-top:0;padding:10px 0 10px 26px}.route li::before{left:-10px;top:14px}.route li.b::before{left:-13px;top:12px}}
+</style>
+<section class="band" id="areas">
+  <div class="wrap">
+    <div class="head" style="margin-bottom:44px">
+      <h2 data-t="areas_h">Where we work</h2>
+      <p data-t="areas_p">Based in Dalaman, covering the coast from Köyceğiz and Dalyan to Fethiye and Kayaköy.</p>
+    </div>
+    <ol class="route" id="route"></ol>
+  </div>
+</section>
+
+<style>
+.faqw{background:var(--sand)}
+.faqg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px 56px}
+details{border-bottom:1px solid var(--line);padding:4px 0}
+details:first-child{border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:56px;font:800 18px Manrope,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;color:var(--teal2);flex:none}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);padding:0 0 18px;max-width:64ch}
+@media(max-width:860px){.faqg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band faqw" id="faq">
+  <div class="wrap faqg">
+    <h2 data-t="faq_h">Questions owners ask us</h2>
+    <div>
+      <details open><summary data-t="q1">Do you speak English?</summary><p data-t="a1">Yes. Quotes, updates and invoices are in English, and your project manager speaks English. We also work in Turkish and Russian.</p></details>
+      <details><summary data-t="q2">Do I need to be in Turkey for the work?</summary><p data-t="a2">No. Many jobs are done while owners are abroad. You can leave a key with us and follow every step on WhatsApp.</p></details>
+      <details><summary data-t="q3">How does payment work?</summary><p data-t="a3">Payment stages are written into your quote before work starts, so you always know what is due and when. We can quote in lira, pounds or euros.</p></details>
+      <details><summary data-t="q4">Do you take small jobs?</summary><p data-t="a4">Yes. A dripping tap, a broken shutter or one room to paint is fine. Small jobs can be grouped into one visit.</p></details>
+      <details><summary data-t="q5">Will my job need a permit?</summary><p data-t="a5">Painting, repairs and like-for-like replacements usually don't. If your job needs approval from the municipality or your site management, we tell you before quoting.</p></details>
+    </div>
+  </div>
+</section>
+
+<style>
+.cg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px 56px;align-items:start}
+.cg .lead{margin-top:14px}
+.ch{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px}
+.ch li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:8px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.ch span{color:var(--mute)}
+.ch a{font-weight:600;overflow-wrap:anywhere}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+form{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,32px);display:grid;gap:18px}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+form .pri{justify-self:start}
+.out{border:1.5px dashed var(--teal2);border-radius:14px;padding:16px;display:grid;gap:12px}
+.out p{white-space:pre-wrap;font-size:15px}
+.out div{display:flex;flex-wrap:wrap;gap:10px}
+@media(max-width:860px){.cg{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.row{grid-template-columns:minmax(0,1fr)}.ch li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="band" id="contact">
+  <div class="wrap cg">
+    <div>
+      <h2 data-t="contact_h">Tell us about your house</h2>
+      <p class="lead" data-t="contact_p">Fill this in and we'll turn it into a WhatsApp message you can send with your photos.</p>
+      <ul class="ch">
+        <li><span>WhatsApp</span><a id="cwa" href="#contact">+90 555 000 00 00</a></li>
+        <li><span data-t="c_mail">Email</span><a id="cml" href="#contact">hello@dalamanrenew.com</a></li>
+        <li><span>Instagram</span><a id="cig" href="https://www.instagram.com/dalamanrenew/">@dalamanrenew</a></li>
+      </ul>
+      <p class="note" data-t="note">Phone number and email are placeholders until the business line is set up.</p>
+    </div>
+    <form id="qf" novalidate>
+      <div class="row">
+        <label for="fn"><span data-t="l_name">Name</span><input id="fn" autocomplete="name"></label>
+        <label for="fa"><span data-t="l_area">Where is the property?</span><select id="fa"></select></label>
+      </div>
+      <label for="fs"><span data-t="l_svc">What do you need?</span><select id="fs"></select></label>
+      <label for="fm"><span data-t="l_msg">Describe the job</span><textarea id="fm" data-p="ph"></textarea></label>
+      <button class="btn pri" type="submit" data-t="btn">Prepare message</button>
+      <div class="out" id="out" hidden>
+        <b data-t="out_h">Your message</b>
+        <p id="otx"></p>
+        <div><a class="btn pri" id="owa" href="#contact" data-t="open">Open in WhatsApp</a><button class="btn sec" type="button" id="ocp" data-t="copy">Copy text</button></div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{background:var(--teal);color:#d4ecee;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center}
+footer .logo{color:#fff}footer .logo b{color:#9fe3e8}
+</style>
+<footer class="band" style="padding-block:32px">
+  <div class="wrap">
+    <a class="logo" href="#top"><span>Dalaman<b>Renew</b></span></a>
+    <p data-t="foot">Renovation, repairs and maintenance for homes in Dalaman and along the Fethiye coast.</p>
+    <p>© 2026 DalamanRenew</p>
+  </div>
+</footer>
+
+<script>
+{
+const C={wa:'905550000000',waShow:'+90 555 000 00 00',mail:'hello@dalamanrenew.com'};
+const IC={
+paint:'M4 4h13v5H4zM17 6.5h3v6h-8v3M11 15.5h2v5h-2z',
+dry:'M3 4h18v16H3zM9 4v16M15 4v16M3 12h6',
+kit:'M3 10h18v10H3zM3 14h18M9 10v10M5 4h6v6H5zM15 6h4',
+cur:'M3 3h18M5 3c0 6 2 12 4 17M19 3c0 6-2 12-4 17M5 20h4M15 20h4',
+plb:'M4 8h8a3 3 0 0 1 3 3v2M4 5v6M12 13h6v3h-6zM15 18v2',
+heat:'M5 6v12M9 6v12M13 6v12M17 6v12M3 9h18M3 15h18',
+ins:'M3 5h18M3 19h18M3 12c2-3 4 3 6 0s4 3 6 0 4 3 6 0',
+win:'M4 3h16v18H4zM12 3v18M4 12h16',
+pool:'M2 16c2 2 4 2 6 0s4 2 6 0 4 2 6 0M2 20c2 2 4 2 6 0s4 2 6 0 4 2 6 0M8 13V4h2M14 13V4h2M8 8h6',
+gar:'M12 21V10M12 10c0-4 3-6 7-6 0 4-3 6-7 6zM12 14c0-3-2-5-6-5 0 3 2 5 6 5z',
+land:'M3 20h18M7 20v-4M7 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zM14 20l3-8 3 8',
+iron:'M4 21V8M20 21V8M4 8c4-5 12-5 16 0M8 21V9M12 21V7M16 21V9M4 14h16'};
+const SV=[
+['paint',0,{en:['Painting','Interior and exterior walls, ceilings, wood and metal, with paints made for sun and sea air.'],tr:['Boya','İç ve dış cephe, tavan, ahşap ve metal boya; güneşe ve deniz havasına dayanıklı ürünlerle.'],ru:['Покраска','Стены внутри и снаружи, потолки, дерево и металл, краски для солнца и морского воздуха.']}],
+['dry',0,{en:['Plasterboard','Partition walls, suspended ceilings, hidden lighting and repairs to cracked plaster.'],tr:['Alçıpan','Bölme duvar, asma tavan, gizli aydınlatma ve çatlak sıva onarımı.'],ru:['Гипсокартон','Перегородки, подвесные потолки, скрытая подсветка и ремонт трещин в штукатурке.']}],
+['kit',0,{en:['Kitchens','Made-to-measure kitchen units, worktops and fitting, from one cupboard to a full kitchen.'],tr:['Mutfak mobilyası','Ölçüye özel mutfak dolabı, tezgâh ve montaj; tek dolaptan komple mutfağa.'],ru:['Кухни','Кухонная мебель на заказ, столешницы и монтаж, от одного шкафа до кухни целиком.']}],
+['cur',0,{en:['Curtains and shutters','Curtains, blinds, roller shutters and fly screens, measured and fitted.'],tr:['Perde ve panjur','Perde, stor, jaluzi, panjur ve sineklik; ölçü ve montaj dahil.'],ru:['Шторы и ставни','Шторы, жалюзи, рольставни и москитные сетки с замером и установкой.']}],
+['plb',1,{en:['Plumbing','Leaks, taps, bathrooms, water heaters, pumps and tanks, repaired or replaced.'],tr:['Sıhhi tesisat','Kaçak, batarya, banyo, şofben, hidrofor ve depo; onarım ya da yenileme.'],ru:['Сантехника','Протечки, смесители, ванные, водонагреватели, насосы и баки: ремонт и замена.']}],
+['heat',1,{en:['Central heating','Radiators, boilers and underfloor heating, installed, serviced and ready for winter.'],tr:['Kalorifer','Radyatör, kombi ve yerden ısıtma; kurulum, bakım ve kışa hazırlık.'],ru:['Отопление','Радиаторы, котлы и тёплые полы: установка, обслуживание и подготовка к зиме.']}],
+['ins',1,{en:['Insulation','Wall and roof insulation that keeps the house cooler in summer and warmer in winter.'],tr:['Isı yalıtımı','Evi yazın serin, kışın sıcak tutan dış cephe ve çatı yalıtımı.'],ru:['Утепление','Утепление стен и кровли: летом в доме прохладнее, зимой теплее.']}],
+['win',1,{en:['Windows and doors','uPVC and aluminium windows, sliding doors and double glazing.'],tr:['Pencere ve kapı','PVC ve alüminyum pencere, sürme kapı ve ısıcam.'],ru:['Окна и двери','Окна из ПВХ и алюминия, раздвижные двери и стеклопакеты.']}],
+['pool',2,{en:['Pools','New pools, renovation, tiling, pumps and filters, plus weekly pool care.'],tr:['Havuz','Yeni havuz, havuz yenileme, kaplama, pompa ve filtre; haftalık havuz bakımı.'],ru:['Бассейны','Строительство и реконструкция, облицовка, насосы и фильтры, еженедельный уход.']}],
+['gar',2,{en:['Garden maintenance','Lawn, hedges, pruning, irrigation and clearing, as a one-off or on a schedule.'],tr:['Bahçe bakımı','Çim, çit, budama, sulama ve temizlik; tek seferlik ya da düzenli.'],ru:['Уход за садом','Газон, живая изгородь, обрезка, полив и уборка: разово или по графику.']}],
+['land',2,{en:['Landscaping','Garden design, terraces, stone paths, planting and automatic irrigation.'],tr:['Peyzaj','Bahçe tasarımı, teras, taş yol, bitkilendirme ve otomatik sulama.'],ru:['Ландшафт','Дизайн сада, террасы, каменные дорожки, посадки и автополив.']}],
+['iron',2,{en:['Ironwork','Gates, railings, window grilles, pergolas and balcony balustrades, made and fitted.'],tr:['Demir doğrama','Bahçe kapısı, korkuluk, pencere demiri, pergole ve balkon korkuluğu; imalat ve montaj.'],ru:['Металлоконструкции','Ворота, перила, решётки на окна, перголы и балконные ограждения: изготовление и монтаж.']}]];
+const AR=[{en:'Kayaköy',ru:'Каякёй'},{en:'Hisarönü & Ovacık',tr:'Hisarönü ve Ovacık',ru:'Хисарёню и Оваджык'},{en:'Fethiye',ru:'Фетхие'},{en:'Çalış',ru:'Чалыш'},{en:'Göcek',ru:'Гёджек'},{en:'Dalaman',ru:'Даламан',b:1},{en:'Sarıgerme',ru:'Сарыгерме'},{en:'Ortaca',ru:'Ортаджа'},{en:'Dalyan',ru:'Дальян'},{en:'Köyceğiz',ru:'Кёйджегиз'}];
+const T={
+tr:{nav1:'Hizmetler',nav2:'Nasıl çalışıyoruz',nav3:'Bölgeler',nav4:'SSS',nav5:'İletişim',navq:'Teklif al',
+h1:'Turkuaz Kıyı\'daki eviniz için tadilat, bakım ve yenileme',lead:'Dalaman, Göcek, Fethiye ve Dalyan\'da boya, havuz, mutfak, tesisat, kalorifer, pencere ve bahçe işleri için tek ekip.',cta1:'WhatsApp\'tan ücretsiz teklif',cta2:'Tüm hizmetler',
+t1:'Türkçe, İngilizce ve Rusça iletişim',t2:'İşe başlamadan önce kalem kalem yazılı teklif',t3:'Siz uzaktayken fotoğraflı ilerleme raporu',t4:'Tüm ustalar için tek muhatap',
+svc_h:'Evinizin ihtiyacı olan her iş, tek ekipten',svc_p:'Boyacı, tesisatçı ve havuzcu peşinde ayrı ayrı koşmayın. İşi bize anlatın; doğru ustayı biz getirelim, sonuçtan da biz sorumlu olalım.',g1:'Ev içi',g2:'Tesisat, ısı ve pencere',g3:'Havuz, bahçe ve dış mekân',
+how_h:'Uzakta mısınız? İşi sizin yerinize biz yönetelim',how_p:'Bölgedeki pek çok ev sahibi yılın bir kısmını başka şehirde ya da yurt dışında geçiriyor. Tüm süreç siz burada olmadan da işler.',
+s1h:'Fotoğraf gönderin ya da görüntülü arayın',s1p:'Sorunu telefonunuzdan gösterin; küçük bir onarım mı yoksa büyük bir iş mi, hemen söyleyelim.',s2h:'Keşif ve yazılı teklif',s2p:'Yerinde keşif ve ölçüm yapar, kalem kalem yazılı teklifimizi TL, sterlin veya euro olarak iletiriz.',s3h:'Haftalık raporla uygulama',s3p:'İlerlemeyi fotoğraf ve kısa videolarla WhatsApp\'tan paylaşırız. Kapsamdaki her değişiklik önce yazılı olarak onayınıza sunulur.',s4h:'Teslim ve son kontrol',s4p:'Biten işi görüntülü olarak birlikte gezer, eksikleri gideririz ve evi temiz teslim ederiz.',
+pk_h:'Yazlık evler için sezonluk bakım',pk1h:'Sezon öncesi hazırlık',pk1p:'Siz ya da misafirleriniz gelmeden rötuş boya, havuzun açılışı, bahçe düzenleme ve genel kontrol.',pk2h:'Aylık havuz ve bahçe bakımı',pk2p:'Düzenli ziyaretlerle havuz temizliği ve su dengesi, sulama, budama ve çim bakımı.',pk3h:'Kış kontrolleri',pk3p:'Nem ve sızıntı kontrolü, kalorifer testi, yoğun yağış sonrası panjur ve fırtına hasarı kontrolü.',
+areas_h:'Hizmet bölgelerimiz',areas_p:'Dalaman merkezliyiz; Köyceğiz ve Dalyan\'dan Fethiye ve Kayaköy\'e kadar hizmet veriyoruz.',base:'Merkezimiz',
+faq_h:'Sık sorulan sorular',q1:'Yabancı ev sahipleriyle nasıl çalışıyorsunuz?',a1:'Teklif, rapor ve faturaları Türkçe, İngilizce veya Rusça hazırlıyoruz; proje yöneticiniz İngilizce konuşur.',q2:'İş sırasında burada bulunmam gerekiyor mu?',a2:'Hayır. Pek çok iş ev sahibi uzaktayken yapılıyor. Anahtarı bize bırakabilir, her adımı WhatsApp\'tan takip edebilirsiniz.',q3:'Ödeme nasıl yapılıyor?',a3:'Ödeme aşamaları işe başlamadan teklifte yazılı olarak belirtilir; neyi ne zaman ödeyeceğinizi baştan bilirsiniz.',q4:'Küçük işleri de alıyor musunuz?',a4:'Evet. Damlatan bir musluk, kırık bir panjur ya da tek bir odanın boyası da olur. Küçük işleri tek ziyarette toplayabiliriz.',q5:'Ruhsat ya da izin gerekiyor mu?',a5:'Boya, onarım ve aynısıyla değişim işlerinde genellikle gerekmez. Belediye ya da site yönetimi onayı gerekiyorsa teklif öncesinde size bildiririz.',
+contact_h:'Evinizi bize anlatın',contact_p:'Formu doldurun, fotoğraflarınızla birlikte gönderebileceğiniz bir WhatsApp mesajı hazırlayalım.',c_mail:'E-posta',note:'Telefon ve e-posta, iş hattı açılana kadar örnek olarak duruyor.',
+l_name:'Adınız',l_area:'Ev nerede?',l_svc:'Hangi iş?',l_msg:'İşi kısaca anlatın',ph:'Örn. Mayıs\'tan önce dış cephe ve havuz kenarı boyansın',btn:'Mesajı hazırla',out_h:'Mesajınız',open:'WhatsApp\'ta aç',copy:'Metni kopyala',copied:'Kopyalandı',
+other:'Başka bir yer',several:'Birden fazla iş / emin değilim',foot:'Dalaman ve Fethiye kıyısındaki evler için tadilat, onarım ve bakım.',
+msg:'Merhaba DalamanRenew, ben {n}. Evim {a} bölgesinde. Şu iş için teklif istiyorum: {s}. {m}',hi:'Merhaba DalamanRenew, evim için teklif almak istiyorum.',title:'DalamanRenew | Dalaman tadilat ve bakım'},
+ru:{nav1:'Услуги',nav2:'Как мы работаем',nav3:'Районы',nav4:'Вопросы',nav5:'Контакты',navq:'Расчёт',
+h1:'Ремонт и обновление вашего дома на Бирюзовом побережье',lead:'Одна команда для покраски, бассейнов, кухонь, сантехники, отопления, окон и сада в Даламане, Гёджеке, Фетхие и Дальяне.',cta1:'Бесплатный расчёт в WhatsApp',cta2:'Все услуги',
+t1:'Общение на русском, английском и турецком',t2:'Письменная смета по пунктам до начала работ',t3:'Фотоотчёты, пока вас нет в Турции',t4:'Один контакт для всех работ',
+svc_h:'Всё, что нужно вашему дому, от одной команды',svc_p:'Не нужно искать отдельно маляра, сантехника и мастера по бассейнам. Расскажите о задаче: мы подберём мастеров и отвечаем за результат.',g1:'Внутри дома',g2:'Вода, тепло и окна',g3:'Бассейн, сад и территория',
+how_h:'Вы за границей? Мы проведём ремонт без вас',how_p:'Многие владельцы живут здесь только часть года. Весь процесс работает, даже если вас нет в Турции.',
+s1h:'Пришлите фото или позвоните по видео',s1p:'Покажите проблему с телефона, и мы сразу скажем, мелкий это ремонт или серьёзная работа.',s2h:'Выезд и письменная смета',s2p:'Приезжаем, делаем замеры и присылаем понятную смету по пунктам в лирах, евро или фунтах.',s3h:'Работы с еженедельным отчётом',s3p:'Фото и короткие видео о ходе работ в WhatsApp. Любые изменения сначала согласуем с вами письменно.',s4h:'Сдача и проверка недочётов',s4p:'Показываем готовую работу по видео, устраняем недочёты и оставляем дом чистым.',
+pk_h:'Сезонный уход за домом для отдыха',pk1h:'Подготовка к сезону',pk1p:'Подкраска, запуск бассейна, уборка сада и полная проверка дома до вашего приезда или заезда гостей.',pk2h:'Бассейн и сад каждый месяц',pk2p:'Регулярная чистка бассейна и баланс воды, полив, обрезка и уход за газоном.',pk3h:'Зимние проверки',pk3p:'Проверка на сырость и протечки, тест отопления, осмотр ставен и повреждений после сильных дождей.',
+areas_h:'Где мы работаем',areas_p:'Мы базируемся в Даламане и работаем на побережье от Кёйджегиза и Дальяна до Фетхие и Каякёя.',base:'Наша база',
+faq_h:'Частые вопросы',q1:'Вы говорите по-русски?',a1:'Сметы, отчёты и счета мы готовим на русском, английском или турецком языке.',q2:'Нужно ли мне быть в Турции во время работ?',a2:'Нет. Многие работы мы выполняем, пока владельцы за границей. Можно оставить нам ключ и следить за каждым этапом в WhatsApp.',q3:'Как происходит оплата?',a3:'Этапы оплаты прописаны в смете до начала работ, поэтому вы всегда знаете, что и когда нужно оплатить. Смету можем составить в лирах, евро или фунтах.',q4:'Вы берётесь за мелкие работы?',a4:'Да: подтекающий кран, сломанные жалюзи или покраска одной комнаты. Мелкие работы можно объединить в один визит.',q5:'Нужно ли разрешение на работы?',a5:'Для покраски, ремонта и замены на аналог обычно нет. Если нужно согласование с муниципалитетом или управляющей компанией комплекса, мы скажем об этом до сметы.',
+contact_h:'Расскажите о вашем доме',contact_p:'Заполните форму, и мы подготовим сообщение для WhatsApp, к которому можно приложить фото.',c_mail:'Почта',note:'Телефон и почта указаны как пример, пока не подключена рабочая линия.',
+l_name:'Имя',l_area:'Где находится дом?',l_svc:'Что нужно сделать?',l_msg:'Опишите задачу',ph:'Например: покрасить фасад и бортик бассейна до мая',btn:'Подготовить сообщение',out_h:'Ваше сообщение',open:'Открыть в WhatsApp',copy:'Скопировать',copied:'Скопировано',
+other:'Другое место',several:'Несколько работ или не уверен(а)',foot:'Ремонт, обновление и обслуживание домов в Даламане и на побережье Фетхие.',
+msg:'Здравствуйте, DalamanRenew! Меня зовут {n}. Мой дом находится в районе {a}. Нужна помощь: {s}. {m}',hi:'Здравствуйте, DalamanRenew! Хочу узнать стоимость работ по дому.',title:'DalamanRenew | Ремонт в Даламане'}};
+const EN={};
+document.querySelectorAll('[data-t]').forEach(e=>{EN[e.dataset.t]=e.innerHTML});
+Object.assign(EN,{ph:'e.g. Repaint the outside walls and the pool coping before May',base:'Our base',copied:'Copied',other:'Somewhere else',several:'Several jobs or not sure',
+msg:'Hello DalamanRenew, my name is {n}. My property is in {a}. I need help with: {s}. {m}',hi:'Hello DalamanRenew, I\'d like a quote for my house.',title:'DalamanRenew | Renovation and repairs in Dalaman'});
+let L='en';
+const tx=k=>(L!=='en'&&T[L][k])||EN[k];
+const wa=t=>'https://wa.me/'+C.wa+'?text='+encodeURIComponent(t);
+const fa=document.getElementById('fa'),fs=document.getElementById('fs');
+function setLang(l){
+  L=T[l]||l==='en'?l:'en';
+  try{localStorage.setItem('dr-lang',L)}catch(e){}
+  document.documentElement.lang=L;document.title=tx('title');
+  document.querySelectorAll('[data-t]').forEach(e=>{e.innerHTML=tx(e.dataset.t)});
+  document.getElementById('fm').placeholder=tx('ph');
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
+  [0,1,2].forEach(g=>{document.getElementById('g'+g).innerHTML=SV.filter(s=>s[1]===g).map(s=>'<li><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+IC[s[0]]+'"/></svg></div><div><b>'+s[2][L][0]+'</b><span>'+s[2][L][1]+'</span></div></li>').join('')});
+  const nm=a=>a[L]||a.en;
+  document.getElementById('route').innerHTML=AR.map(a=>'<li'+(a.b?' class="b"':'')+'>'+nm(a)+(a.b?'<small>'+tx('base')+'</small>':'')+'</li>').join('');
+  const av=fa.value,sv=fs.value;
+  fa.innerHTML=AR.map((a,i)=>'<option value="'+i+'">'+nm(a)+'</option>').join('')+'<option value="x">'+tx('other')+'</option>';
+  fs.innerHTML=SV.map(s=>'<option value="'+s[0]+'">'+s[2][L][0]+'</option>').join('')+'<option value="x">'+tx('several')+'</option>';
+  fa.value=av||'5';fs.value=sv||'paint';
+  document.querySelectorAll('a.wa').forEach(a=>{a.href=wa(tx('hi'))});
+}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+const cwa=document.getElementById('cwa');cwa.textContent=C.waShow;cwa.href='https://wa.me/'+C.wa;
+const cml=document.getElementById('cml');cml.textContent=C.mail;cml.href='mailto:'+C.mail;
+document.getElementById('qf').addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  const opt=s=>s.options[s.selectedIndex]?.textContent||'';
+  const m=tx('msg').replace('{n}',v('fn')||'-').replace('{a}',opt(fa)).replace('{s}',opt(fs)).replace('{m}',v('fm')).trim();
+  document.getElementById('otx').textContent=m;
+  document.getElementById('owa').href=wa(m);
+  document.getElementById('out').hidden=false;
+});
+document.getElementById('ocp').addEventListener('click',ev=>{
+  const b=ev.currentTarget,t=document.getElementById('otx').textContent;
+  navigator.clipboard.writeText(t).then(()=>{b.textContent=tx('copied')}).catch(()=>{const r=document.createRange();r.selectNodeContents(document.getElementById('otx'));const s=getSelection();s.removeAllRanges();s.addRange(r)});
+});
+let start='en';
+try{start=localStorage.getItem('dr-lang')||''}catch(e){start=''}
+if(!start){const n=(navigator.language||'en').slice(0,2);start=(n==='tr'||n==='ru')?n:'en'}
+setLang(start);
+}
+</script>
+</body>
+</html>
