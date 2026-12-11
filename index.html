@@ -225,8 +225,17 @@ p{margin:0}a{color:inherit}
 .route li.b::before{background:var(--bou);border-color:var(--bou);width:23px;height:23px;top:-13px}
 .route li.b{font:800 18px Manrope,sans-serif}
 .route small{display:block;font:600 13px Inter,sans-serif;color:var(--bou)}
+.route li{cursor:default;transition:color .2s,border-color .2s;outline:none}
+.route li::before{transition:transform .25s,background .25s,border-color .25s,box-shadow .25s}
+.route li::after{content:"";position:absolute;top:-10px;left:0;width:17px;height:17px;border-radius:50%;border:2px solid var(--bou);opacity:0;pointer-events:none}
+.route li.b::after{width:23px;height:23px;top:-13px;animation:ping 2.4s ease-out infinite}
+.route li:hover,.route li:focus-visible,.route li:active{color:var(--bou);border-top-color:var(--bou)}
+.route li:hover::before,.route li:focus-visible::before,.route li:active::before{transform:scale(1.45);background:var(--bou);border-color:var(--bou);box-shadow:0 0 0 6px color-mix(in srgb,var(--bou) 22%,transparent)}
+.route li:hover::after,.route li:focus-visible::after,.route li:active::after{animation:ping 1s ease-out infinite}
+@keyframes ping{0%{transform:scale(1);opacity:.85}100%{transform:scale(2.8);opacity:0}}
 @media(max-width:1000px){.route{grid-template-columns:repeat(5,minmax(0,1fr));row-gap:34px}}
 @media(max-width:560px){.route{grid-template-columns:minmax(0,1fr);row-gap:0;border-left:3px solid var(--teal2);margin-left:10px}.route li{border-top:0;padding:10px 0 10px 26px}.route li::before{left:-10px;top:14px}.route li.b::before{left:-13px;top:12px}}
+@media(max-width:560px){.route li::after{left:-10px;top:14px}.route li.b::after{left:-13px;top:12px}}
 </style>
 <section class="band" id="areas">
   <div class="wrap">
@@ -405,7 +414,7 @@ function setLang(l){
   document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
   [0,1,2].forEach(g=>{document.getElementById('g'+g).innerHTML=SV.filter(s=>s[1]===g).map(s=>'<li><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+IC[s[0]]+'"/></svg></div><div><b>'+s[2][L][0]+'</b><span>'+s[2][L][1]+'</span></div></li>').join('')});
   const nm=a=>a[L]||a.en;
-  document.getElementById('route').innerHTML=AR.map(a=>'<li'+(a.b?' class="b"':'')+'>'+nm(a)+(a.b?'<small>'+tx('base')+'</small>':'')+'</li>').join('');
+  document.getElementById('route').innerHTML=AR.map(a=>'<li tabindex="0"'+(a.b?' class="b"':'')+'>'+nm(a)+(a.b?'<small>'+tx('base')+'</small>':'')+'</li>').join('');
   const av=fa.value,sv=fs.value;
   fa.innerHTML=AR.map((a,i)=>'<option value="'+i+'">'+nm(a)+'</option>').join('')+'<option value="x">'+tx('other')+'</option>';
   fs.innerHTML=SV.map(s=>'<option value="'+s[0]+'">'+s[2][L][0]+'</option>').join('')+'<option value="x">'+tx('several')+'</option>';
