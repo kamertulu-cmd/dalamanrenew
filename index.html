@@ -507,6 +507,7 @@ document.getElementById('ocp').addEventListener('click',ev=>{
 let start='en';
 try{start=localStorage.getItem('dr-lang')||''}catch(e){start=''}
 if(!start){const n=(navigator.language||'en').slice(0,2);start=(n==='tr'||n==='ru')?n:'en'}
+{const q=new URLSearchParams(location.search).get('lang');if(q==='en'||q==='tr'||q==='ru')start=q}
 if(matchMedia('(hover:none)').matches)document.getElementById('hint').dataset.t='hintT';
 setLang(start);
 (()=>{
