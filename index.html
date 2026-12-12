@@ -61,7 +61,7 @@ p{margin:0}a{color:inherit}
       <a href="#how" data-t="nav2">How it works</a>
       <a href="#areas" data-t="nav3">Areas</a>
       <a href="#faq" data-t="nav4">FAQ</a>
-      <a href="/blog/" data-t="nav6">Blog</a>
+      <a class="bl" href="/blog/" data-t="nav6">Blog</a>
       <a href="#contact" data-t="nav5">Contact</a>
     </nav>
     <div class="lang" role="group" aria-label="Language">
@@ -397,7 +397,7 @@ footer .logo{color:#fff}footer .logo b{color:#9fe3e8}
   <div class="wrap">
     <a class="logo" href="#top"><span>Renew<b>MyVilla</b></span></a>
     <p data-t="foot">Renovation, repairs and maintenance for homes in Dalaman and along the Fethiye coast.</p>
-    <p><a href="/blog/">Blog</a> · © 2026 RenewMyVilla</p>
+    <p><a class="bl" href="/blog/">Blog</a> · © 2026 RenewMyVilla</p>
   </div>
 </footer>
 
@@ -477,6 +477,7 @@ function setLang(l){
   try{localStorage.setItem('dr-lang',L)}catch(e){}
   document.documentElement.lang=L;document.title=tx('title');
   document.querySelectorAll('[data-t]').forEach(e=>{e.innerHTML=tx(e.dataset.t)});
+  document.querySelectorAll('a.bl').forEach(a=>{a.href=L==='en'?'/blog/':'/'+L+'/blog/'});
   document.getElementById('fm').placeholder=tx('ph');
   document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
   [0,1,2].forEach(g=>{document.getElementById('g'+g).innerHTML=SV.filter(s=>s[1]===g).map(s=>'<li><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="'+IC[s[0]]+'"/></svg></div><div><b>'+s[2][L][0]+'</b><span>'+s[2][L][1]+'</span></div></li>').join('')});
@@ -507,7 +508,7 @@ document.getElementById('ocp').addEventListener('click',ev=>{
 let start='en';
 try{start=localStorage.getItem('dr-lang')||''}catch(e){start=''}
 if(!start){const n=(navigator.language||'en').slice(0,2);start=(n==='tr'||n==='ru')?n:'en'}
-{const q=new URLSearchParams(location.search).get('lang');if(q==='en'||q==='tr'||q==='ru')start=q}
+{const q=new URLSearchParams(location.search).get('lang');if(q==='en'||q==='tr'||q==='ru'){start=q;try{const u=new URL(location.href);u.searchParams.delete('lang');history.replaceState(null,'',u.pathname+u.search+u.hash)}catch(e){}}}
 if(matchMedia('(hover:none)').matches)document.getElementById('hint').dataset.t='hintT';
 setLang(start);
 (()=>{
