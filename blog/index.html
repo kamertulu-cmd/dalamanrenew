@@ -6,6 +6,10 @@
 <title>Villa Care Guides for Turkey | RenewMyVilla Blog</title>
 <meta name="description" content="Practical guides for villa owners in Dalaman, Göcek, Fethiye and Dalyan: winter closing, damp, painting, pools, air conditioning and looking after your home from the UK.">
 <link rel="canonical" href="https://renewmyvilla.com/blog/">
+<link rel="alternate" hreflang="en-GB" href="https://renewmyvilla.com/blog/">
+<link rel="alternate" hreflang="tr" href="https://renewmyvilla.com/tr/blog/">
+<link rel="alternate" hreflang="ru" href="https://renewmyvilla.com/ru/blog/">
+<link rel="alternate" hreflang="x-default" href="https://renewmyvilla.com/blog/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
@@ -50,6 +54,11 @@ footer a{color:var(--mute)}
 @media print{.nav,.cta,footer{display:none}}
 </style>
 <style>
+.lsw{display:flex;border:1.5px solid var(--line);border-radius:999px;padding:3px}
+.lsw a{font:600 14px Inter,sans-serif;min-width:42px;min-height:36px;display:grid;place-items:center;border-radius:999px;text-decoration:none;color:var(--mute)}
+.lsw a[aria-current]{background:var(--teal);color:#fff}
+@media(max-width:820px){.lsw{margin-inline-start:auto}.nav .btn{margin-inline-start:0}}
+@media(max-width:480px){.nav .in{gap:8px;padding:0 12px}.lsw a{min-width:34px;font-size:13px}.logo{font-size:17px}.logo svg{width:26px;height:26px}}
 .cards{display:grid;gap:22px;margin-top:26px}
 .card{display:grid;grid-template-columns:260px 1fr;gap:20px;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:18px;overflow:hidden}
 .card img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/10}
@@ -63,25 +72,28 @@ footer a{color:var(--mute)}
 <body>
 <header class="nav">
   <div class="in">
-    <a class="logo" href="/" aria-label="RenewMyVilla home"><svg width="32" height="32" viewBox="0 0 34 34" aria-hidden="true"><path d="M4 16 17 5l13 11v13H4z" fill="var(--teal2)"/><path d="M4 24c3 3 6 3 9 0s6 3 9 0 6 3 8 1v4H4z" fill="var(--bou)"/><rect x="14" y="15" width="6" height="6" rx="1" fill="var(--bg)"/></svg><span>Renew<b>MyVilla</b></span></a>
+    <a class="logo" href="/" aria-label="RenewMyVilla"><svg width="32" height="32" viewBox="0 0 34 34" aria-hidden="true"><path d="M4 16 17 5l13 11v13H4z" fill="var(--teal2)"/><path d="M4 24c3 3 6 3 9 0s6 3 9 0 6 3 8 1v4H4z" fill="var(--bou)"/><rect x="14" y="15" width="6" height="6" rx="1" fill="var(--bg)"/></svg><span>Renew<b>MyVilla</b></span></a>
     <nav class="links" aria-label="Main">
       <a href="/#services">Services</a><a href="/#how">How it works</a><a href="/#areas">Areas</a><a href="/blog/" aria-current="page">Blog</a><a href="/#contact">Contact</a>
     </nav>
+    <div class="lsw" role="group" aria-label="Language"><a href="/blog/" hreflang="en-GB" aria-current="true">EN</a><a href="/tr/blog/" hreflang="tr">TR</a><a href="/ru/blog/" hreflang="ru">RU</a></div>
     <a class="btn" href="https://wa.me/908503080653?text=Hello%2C%20I%20would%20like%20a%20quote%20for%20my%20villa." rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 13.9c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg><span>Free quote</span></a>
   </div>
 </header>
+
 <article style="max-width:900px">
   <p class="crumb"><a href="/">Home</a> › Blog</p>
   <h1>Villa care guides</h1>
   <p class="meta" style="font-size:18px">Practical advice for owners of holiday homes in Dalaman, Göcek, Fethiye and Dalyan, written by the team that does the work.</p>
   <div class="cards">
     <a class="card" href="/blog/closing-villa-for-winter-turkey/">
-      <img src="/blog/img/villa-winter.webp" width="1600" height="900" alt="White villa with teal shutters and a pool" loading="lazy">
+      <img src="/blog/img/villa-winter.webp" width="1600" height="900" alt="White villa with teal shutters and a pool on the Turquoise Coast in late afternoon light" loading="lazy">
       <div><p>12 December 2026 · 7 min read</p><h2>Closing Your Turkish Villa for Winter: A Checklist</h2><p>Water, power, damp, pool, garden and security: what to do before you fly home for the winter.</p></div>
     </a>
   </div>
   <p class="soon">A new guide every week. Next: damp and mould in Turkish holiday homes.</p>
 </article>
+
 <footer>
   <div class="in">
     <span>© 2026 RenewMyVilla · Renovation, repairs and villa care in Dalaman, Göcek, Fethiye and Dalyan</span>
