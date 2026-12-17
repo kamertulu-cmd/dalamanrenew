@@ -477,7 +477,6 @@ const wa=t=>'https://wa.me/'+C.wa+'?text='+encodeURIComponent(t);
 const fa=document.getElementById('fa'),fs=document.getElementById('fs');
 function setLang(l){
   L=T[l]||l==='en'?l:'en';
-  try{localStorage.setItem('dr-lang',L)}catch(e){}
   document.documentElement.lang=L;document.title=tx('title');
   document.querySelectorAll('[data-t]').forEach(e=>{e.innerHTML=tx(e.dataset.t)});
   document.querySelectorAll('a.bl').forEach(a=>{a.href=L==='en'?'/blog/':'/'+L+'/blog/'});
@@ -509,8 +508,6 @@ document.getElementById('ocp').addEventListener('click',ev=>{
   navigator.clipboard.writeText(t).then(()=>{b.textContent=tx('copied')}).catch(()=>{const r=document.createRange();r.selectNodeContents(document.getElementById('otx'));const s=getSelection();s.removeAllRanges();s.addRange(r)});
 });
 let start='en';
-try{start=localStorage.getItem('dr-lang')||''}catch(e){start=''}
-if(!start){const n=(navigator.language||'en').slice(0,2);start=(n==='tr'||n==='ru')?n:'en'}
 {const q=new URLSearchParams(location.search).get('lang');if(q==='en'||q==='tr'||q==='ru'){start=q;try{const u=new URL(location.href);u.searchParams.delete('lang');history.replaceState(null,'',u.pathname+u.search+u.hash)}catch(e){}}}
 if(matchMedia('(hover:none)').matches)document.getElementById('hint').dataset.t='hintT';
 setLang(start);
