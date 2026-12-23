@@ -1,0 +1,28 @@
+{
+  "not": "RenewMyVilla blog + sosyal medya takvimi. Haftalik gorev bu dosyayi okur, sirasi gelen ilk 'bekliyor' yaziyi yazar, yayinlar ve durumunu 'yayinda' yapar.",
+  "blog": [
+    {"no": 1, "slug": "closing-villa-for-winter-turkey", "baslik": "Closing Your Turkish Villa for Winter", "tarih": "2026-12-12", "durum": "yayinda"},
+    {"no": 2, "slug": "damp-mould-turkish-holiday-home", "baslik": "Damp and Mould in Turkish Holiday Homes", "tarih": "2026-12-13", "durum": "yayinda"},
+    {"no": 3, "slug": "who-looks-after-your-villa-uk", "baslik": "Who Looks After Your Villa When You Are in the UK?", "tarih": "2026-12-23", "durum": "yayinda"},
+    {"no": 11, "slug": "renovating-villa-from-abroad", "baslik": "Renovating a Villa from Abroad: How Our Process Works", "hedef_arama": "villa renovation Fethiye", "icerik": "WhatsApp'tan fotograf -> kesif -> yazili Ingilizce, kalem kalem teklif -> is boyunca haftalik fotografli rapor -> bitince video ile teslim. Reel 2 ile ayni hikaye. Fiyat yazma.", "planli": "2026-12-28", "durum": "bekliyor"},
+    {"no": 9, "slug": "dask-earthquake-insurance-foreign-owners", "baslik": "DASK Earthquake Insurance for Foreign Owners", "hedef_arama": "DASK earthquake insurance foreigners", "icerik": "DASK nedir, zorunlu, her yil yenilenir, su/elektrik abonelikleri icin gerekir, nasil yenilenir. 2026 degisiklikleri (Resmi Gazete 21 Agustos 2026, No. 33347; 5 Eylul 2026'dan itibaren satista policenin aliciya gecmemesi) YAZMADAN ONCE web aramasiyla resmi kaynaktan (dask.gov.tr, Resmi Gazete) dogrula; dogrulanamazsa o kismi yazma.", "planli": "2027-01-04", "durum": "bekliyor"},
+    {"no": 5, "slug": "cost-to-paint-villa-turkey", "baslik": "What Affects the Cost of Painting a Villa in Turkey?", "hedef_arama": "painting villa Turkey cost", "icerik": "Fiyati etkileyen kalemler (alan, yukseklik/iskele, yuzey hazirligi, nem/catlak onarimi, boya kalitesi, ic/dis), teklif nasil okunur, neye dikkat edilir. RAKAM VERME: kullanici fiyat bilgisi vermedi; 'ucretsiz teklif icin WhatsApp' ile bitir.", "planli": "2027-01-11", "durum": "bekliyor"},
+    {"no": 6, "slug": "wooden-shutters-repair-repaint-replace", "baslik": "Wooden Shutters: Repair, Repaint or Replace?", "hedef_arama": "replace shutters Turkey", "icerik": "Gunes ve tuz hasari, belirtiler, bakim periyodu, ne zaman tamir / boya / degisim. Fiyat yok.", "planli": "2027-01-18", "durum": "bekliyor"},
+    {"no": 4, "slug": "get-villa-ready-for-season", "baslik": "Getting Your Villa Ready for the Season: A March-April Plan", "hedef_arama": "prepare villa for summer Turkey", "icerik": "Boya, havuz acilisi, klima servisi, bahce, temizlik; hafta hafta takvim.", "planli": "2027-01-25", "durum": "bekliyor"},
+    {"no": 7, "slug": "green-pool-fix-prevent", "baslik": "Green Pool on Arrival? How to Fix It and Prevent It", "hedef_arama": "green pool fix Turkey villa", "icerik": "Kimyasal denge, filtre, kis kapatma, haftalik bakim. Guvenlik: kimyasallari karistirma uyarisi.", "planli": "2027-02-01", "durum": "bekliyor"},
+    {"no": 8, "slug": "air-conditioning-service-before-summer", "baslik": "Air Conditioning Service Before Summer", "hedef_arama": "air conditioning service Dalaman", "icerik": "Filtre, gaz, dis unite, inverter; servis ne zaman.", "planli": "2027-02-08", "durum": "bekliyor"},
+    {"no": 10, "slug": "villa-garden-care-mediterranean", "baslik": "Garden Care in a Mediterranean Climate", "hedef_arama": "villa garden care Gocek", "icerik": "Kurakliga dayanikli bitkiler, sulama, kis budamasi.", "planli": "2027-02-15", "durum": "bekliyor"},
+    {"no": 12, "slug": "dalaman-gocek-fethiye-dalyan-holiday-home", "baslik": "Dalaman, Gocek, Fethiye or Dalyan: Living With a Holiday Home in Each", "hedef_arama": "holiday home Dalaman", "icerik": "Bolge bolge iklim, nem, ulasim, bakim ihtiyaclari.", "planli": "2027-02-22", "durum": "bekliyor"}
+  ],
+  "sosyal": [
+    {"tarih": "2026-12-12", "tur": "reel", "konu": "Reel 1 (3D)", "durum": "yayinda"},
+    {"tarih": "2026-12-13", "tur": "reel", "konu": "Reel 2 (3D)", "durum": "yayinda"},
+    {"tarih": "2026-12-14", "tur": "reel", "konu": "Reel 3 (3D)", "durum": "yayinda"},
+    {"tarih": "2026-12-17", "tur": "reel", "konu": "Reel 4 (3D) kis bakimi", "durum": "yayinda"},
+    {"tarih": "2026-12-23", "tur": "carousel", "konu": "Blog 3: who looks after your villa", "durum": "planlandi"},
+    {"tarih": "2026-12-26", "tur": "carousel", "konu": "Blog 2: damp and mould", "durum": "planlandi"}
+  ],
+  "bekleyen_kullanici_karari": [
+    "Google Flow AI once/sonra videosu (~/Downloads/RenewMyVilla-Flow-Once-Sonra.mp4): kullanici 'beklesin' dedi. Kullanici onaylamadan paylasma."
+  ]
+}
