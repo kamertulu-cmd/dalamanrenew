@@ -1,0 +1,22 @@
+{
+ "image": "../../blog/img/villa-damp.webp",
+ "slides": [
+  {"teal": true, "kick": "Back in spring?", "h1": "Musty smell and black spots on the wall?", "lead": "Damp in a Turkish holiday home has a cause, and the cause decides the fix.", "img": true, "swipe": "Swipe →"},
+  {"kick": "Type 1", "h2": "Condensation", "items": [
+     ["Signs", "Black mould in corners and behind furniture, water on the glass"],
+     ["Why", "Warm, moist air meets a cold wall in a closed house"],
+     ["Fix", "Air the house, dehumidifier, fans; insulate cold spots"]]},
+  {"kick": "Type 2", "h2": "Water getting in", "items": [
+     ["Signs", "Patches that grow after heavy rain, brown marks on ceilings"],
+     ["Why", "Roof terrace membrane, blocked drains, cracked render, window seals"],
+     ["Fix", "Repair the source first, then dry and repaint"]]},
+  {"kick": "Type 3", "h2": "Rising damp", "items": [
+     ["Signs", "Damage along the bottom of ground-floor walls, white salty powder"],
+     ["Why", "Soil or paving above floor level, irrigation hitting the wall"],
+     ["Fix", "Lower and slope the ground, move irrigation, breathable plaster"]]},
+  {"kick": "Try this", "h2": "The kitchen foil test", "lead": "Tape a 30 × 30 cm square of foil tightly to the damp wall and leave it for two days.", "items": [
+     ["Wet on the outside?", "Condensation: the moisture is in the room"],
+     ["Wet against the wall?", "The water is coming through the wall"]]},
+  {"teal": true, "kick": "Don't", "h2": "Never paint over damp", "lead": "It comes back through the new paint, often within months. Find the cause first.", "cta": {"wa": "WhatsApp +90 850 308 06 53", "url": "Full guide: renewmyvilla.com/blog"}}
+ ]
+}

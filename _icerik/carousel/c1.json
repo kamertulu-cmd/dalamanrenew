@@ -1,0 +1,28 @@
+{
+ "image": "../../blog/img/villa-care-uk.webp",
+ "slides": [
+  {"teal": true, "kick": "Villa owners in the UK", "h1": "Who is checking your villa this winter?", "lead": "4 options, what a proper visit covers, and what to ask before you hand over your keys.", "img": true, "swipe": "Swipe →"},
+  {"kick": "Your options", "h2": "Who can look after it?", "items": [
+     ["A neighbour or friend", "Fine for a quick look after a storm, but it runs on goodwill."],
+     ["A local caretaker", "Valuable, but often alone, with no written reports."],
+     ["A villa care company", "Fixed visits, photo reports, one number to call."],
+     ["Your rental agency", "Check what they really do once the season ends."]]},
+  {"kick": "Every visit", "h2": "What a proper check covers", "check": true, "items": [
+     ["Roof, drains, gutters", "Storm damage, blocked terrace drains"],
+     ["Damp and leaks inside", "Ceilings, sinks, water heater"],
+     ["Air the house", "Open up on a dry day, empty dehumidifiers"],
+     ["Meter readings", "A jump in water use means a leak"],
+     ["Dated photo report", "Sent to you the same day"]]},
+  {"kick": "While you are away", "h2": "Don't forget the paperwork", "items": [
+     ["Electricity, water, internet", "Set up automatic payment from your Turkish bank"],
+     ["Property tax (emlak vergisi)", "Two instalments: end of May and end of November"],
+     ["DASK earthquake insurance", "Compulsory, renewed every year"],
+     ["Home insurance", "Check the rules for empty homes"]]},
+  {"kick": "Before you hand over the keys", "h2": "Ask these questions", "items": [
+     ["How often will you visit?", ""],
+     ["Will I get dated photos every time?", ""],
+     ["Who holds my keys, and how are they labelled?", ""],
+     ["Will you ask me before spending money?", ""]]},
+  {"teal": true, "kick": "RenewMyVilla", "h2": "We check your villa while you are in the UK", "lead": "Fixed visits, inside and out, and a dated photo report after every one. Dalaman · Göcek · Fethiye · Dalyan.", "cta": {"wa": "WhatsApp +90 850 308 06 53", "url": "Full guide: renewmyvilla.com/blog"}}
+ ]
+}
