@@ -28,7 +28,8 @@
    "baslik": "Renovating a Villa from Abroad: How Our Process Works",
    "hedef_arama": "villa renovation Fethiye",
    "icerik": "WhatsApp'tan fotograf -> kesif -> yazili Ingilizce, kalem kalem teklif -> is boyunca haftalik fotografli rapor -> bitince video ile teslim. Reel 2 ile ayni hikaye. Fiyat yazma.",
-   "durum": "bekliyor"
+   "durum": "yayinda",
+   "tarih": "2026-12-24"
   },
   {
    "no": 9,
@@ -284,6 +285,12 @@
    "tarih": "2026-12-23",
    "tur": "carousel",
    "konu": "Blog 3: who looks after your villa",
+   "durum": "planlandi"
+  },
+  {
+   "tarih": "2026-12-24",
+   "tur": "carousel",
+   "konu": "Blog 11: renovating a villa from abroad",
    "durum": "planlandi"
   },
   {
