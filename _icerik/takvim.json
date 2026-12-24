@@ -1,28 +1,299 @@
 {
-  "not": "RenewMyVilla blog + sosyal medya takvimi. Haftalik gorev bu dosyayi okur, sirasi gelen ilk 'bekliyor' yaziyi yazar, yayinlar ve durumunu 'yayinda' yapar.",
-  "blog": [
-    {"no": 1, "slug": "closing-villa-for-winter-turkey", "baslik": "Closing Your Turkish Villa for Winter", "tarih": "2026-12-12", "durum": "yayinda"},
-    {"no": 2, "slug": "damp-mould-turkish-holiday-home", "baslik": "Damp and Mould in Turkish Holiday Homes", "tarih": "2026-12-13", "durum": "yayinda"},
-    {"no": 3, "slug": "who-looks-after-your-villa-uk", "baslik": "Who Looks After Your Villa When You Are in the UK?", "tarih": "2026-12-23", "durum": "yayinda"},
-    {"no": 11, "slug": "renovating-villa-from-abroad", "baslik": "Renovating a Villa from Abroad: How Our Process Works", "hedef_arama": "villa renovation Fethiye", "icerik": "WhatsApp'tan fotograf -> kesif -> yazili Ingilizce, kalem kalem teklif -> is boyunca haftalik fotografli rapor -> bitince video ile teslim. Reel 2 ile ayni hikaye. Fiyat yazma.", "planli": "2026-12-28", "durum": "bekliyor"},
-    {"no": 9, "slug": "dask-earthquake-insurance-foreign-owners", "baslik": "DASK Earthquake Insurance for Foreign Owners", "hedef_arama": "DASK earthquake insurance foreigners", "icerik": "DASK nedir, zorunlu, her yil yenilenir, su/elektrik abonelikleri icin gerekir, nasil yenilenir. 2026 degisiklikleri (Resmi Gazete 21 Agustos 2026, No. 33347; 5 Eylul 2026'dan itibaren satista policenin aliciya gecmemesi) YAZMADAN ONCE web aramasiyla resmi kaynaktan (dask.gov.tr, Resmi Gazete) dogrula; dogrulanamazsa o kismi yazma.", "planli": "2027-01-04", "durum": "bekliyor"},
-    {"no": 5, "slug": "cost-to-paint-villa-turkey", "baslik": "What Affects the Cost of Painting a Villa in Turkey?", "hedef_arama": "painting villa Turkey cost", "icerik": "Fiyati etkileyen kalemler (alan, yukseklik/iskele, yuzey hazirligi, nem/catlak onarimi, boya kalitesi, ic/dis), teklif nasil okunur, neye dikkat edilir. RAKAM VERME: kullanici fiyat bilgisi vermedi; 'ucretsiz teklif icin WhatsApp' ile bitir.", "planli": "2027-01-11", "durum": "bekliyor"},
-    {"no": 6, "slug": "wooden-shutters-repair-repaint-replace", "baslik": "Wooden Shutters: Repair, Repaint or Replace?", "hedef_arama": "replace shutters Turkey", "icerik": "Gunes ve tuz hasari, belirtiler, bakim periyodu, ne zaman tamir / boya / degisim. Fiyat yok.", "planli": "2027-01-18", "durum": "bekliyor"},
-    {"no": 4, "slug": "get-villa-ready-for-season", "baslik": "Getting Your Villa Ready for the Season: A March-April Plan", "hedef_arama": "prepare villa for summer Turkey", "icerik": "Boya, havuz acilisi, klima servisi, bahce, temizlik; hafta hafta takvim.", "planli": "2027-01-25", "durum": "bekliyor"},
-    {"no": 7, "slug": "green-pool-fix-prevent", "baslik": "Green Pool on Arrival? How to Fix It and Prevent It", "hedef_arama": "green pool fix Turkey villa", "icerik": "Kimyasal denge, filtre, kis kapatma, haftalik bakim. Guvenlik: kimyasallari karistirma uyarisi.", "planli": "2027-02-01", "durum": "bekliyor"},
-    {"no": 8, "slug": "air-conditioning-service-before-summer", "baslik": "Air Conditioning Service Before Summer", "hedef_arama": "air conditioning service Dalaman", "icerik": "Filtre, gaz, dis unite, inverter; servis ne zaman.", "planli": "2027-02-08", "durum": "bekliyor"},
-    {"no": 10, "slug": "villa-garden-care-mediterranean", "baslik": "Garden Care in a Mediterranean Climate", "hedef_arama": "villa garden care Gocek", "icerik": "Kurakliga dayanikli bitkiler, sulama, kis budamasi.", "planli": "2027-02-15", "durum": "bekliyor"},
-    {"no": 12, "slug": "dalaman-gocek-fethiye-dalyan-holiday-home", "baslik": "Dalaman, Gocek, Fethiye or Dalyan: Living With a Holiday Home in Each", "hedef_arama": "holiday home Dalaman", "icerik": "Bolge bolge iklim, nem, ulasim, bakim ihtiyaclari.", "planli": "2027-02-22", "durum": "bekliyor"}
-  ],
-  "sosyal": [
-    {"tarih": "2026-12-12", "tur": "reel", "konu": "Reel 1 (3D)", "durum": "yayinda"},
-    {"tarih": "2026-12-13", "tur": "reel", "konu": "Reel 2 (3D)", "durum": "yayinda"},
-    {"tarih": "2026-12-14", "tur": "reel", "konu": "Reel 3 (3D)", "durum": "yayinda"},
-    {"tarih": "2026-12-17", "tur": "reel", "konu": "Reel 4 (3D) kis bakimi", "durum": "yayinda"},
-    {"tarih": "2026-12-23", "tur": "carousel", "konu": "Blog 3: who looks after your villa", "durum": "planlandi"},
-    {"tarih": "2026-12-26", "tur": "carousel", "konu": "Blog 2: damp and mould", "durum": "planlandi"}
-  ],
-  "bekleyen_kullanici_karari": [
-    "Google Flow AI once/sonra videosu (~/Downloads/RenewMyVilla-Flow-Once-Sonra.mp4): kullanici 'beklesin' dedi. Kullanici onaylamadan paylasma."
-  ]
+ "not": "RenewMyVilla blog + sosyal medya takvimi. Gunluk gorev her gun sirasi gelen ilk 'bekliyor' yaziyi yazar, yayinlar ve durumunu 'yayinda' yapar (planli tarihleri artik kullanilmiyor; her gun bir yazi). Liste bitince GOREV.md'deki kurallarla yeni konu eklenir.",
+ "blog": [
+  {
+   "no": 1,
+   "slug": "closing-villa-for-winter-turkey",
+   "baslik": "Closing Your Turkish Villa for Winter",
+   "tarih": "2026-12-12",
+   "durum": "yayinda"
+  },
+  {
+   "no": 2,
+   "slug": "damp-mould-turkish-holiday-home",
+   "baslik": "Damp and Mould in Turkish Holiday Homes",
+   "tarih": "2026-12-13",
+   "durum": "yayinda"
+  },
+  {
+   "no": 3,
+   "slug": "who-looks-after-your-villa-uk",
+   "baslik": "Who Looks After Your Villa When You Are in the UK?",
+   "tarih": "2026-12-23",
+   "durum": "yayinda"
+  },
+  {
+   "no": 11,
+   "slug": "renovating-villa-from-abroad",
+   "baslik": "Renovating a Villa from Abroad: How Our Process Works",
+   "hedef_arama": "villa renovation Fethiye",
+   "icerik": "WhatsApp'tan fotograf -> kesif -> yazili Ingilizce, kalem kalem teklif -> is boyunca haftalik fotografli rapor -> bitince video ile teslim. Reel 2 ile ayni hikaye. Fiyat yazma.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 9,
+   "slug": "dask-earthquake-insurance-foreign-owners",
+   "baslik": "DASK Earthquake Insurance for Foreign Owners",
+   "hedef_arama": "DASK earthquake insurance foreigners",
+   "icerik": "DASK nedir, zorunlu, her yil yenilenir, su/elektrik abonelikleri icin gerekir, nasil yenilenir. 2026 degisiklikleri (Resmi Gazete 21 Agustos 2026, No. 33347; 5 Eylul 2026'dan itibaren satista policenin aliciya gecmemesi) YAZMADAN ONCE web aramasiyla resmi kaynaktan (dask.gov.tr, Resmi Gazete) dogrula; dogrulanamazsa o kismi yazma.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 5,
+   "slug": "cost-to-paint-villa-turkey",
+   "baslik": "What Affects the Cost of Painting a Villa in Turkey?",
+   "hedef_arama": "painting villa Turkey cost",
+   "icerik": "Fiyati etkileyen kalemler (alan, yukseklik/iskele, yuzey hazirligi, nem/catlak onarimi, boya kalitesi, ic/dis), teklif nasil okunur, neye dikkat edilir. RAKAM VERME: kullanici fiyat bilgisi vermedi; 'ucretsiz teklif icin WhatsApp' ile bitir.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 6,
+   "slug": "wooden-shutters-repair-repaint-replace",
+   "baslik": "Wooden Shutters: Repair, Repaint or Replace?",
+   "hedef_arama": "replace shutters Turkey",
+   "icerik": "Gunes ve tuz hasari, belirtiler, bakim periyodu, ne zaman tamir / boya / degisim. Fiyat yok.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 4,
+   "slug": "get-villa-ready-for-season",
+   "baslik": "Getting Your Villa Ready for the Season: A March-April Plan",
+   "hedef_arama": "prepare villa for summer Turkey",
+   "icerik": "Boya, havuz acilisi, klima servisi, bahce, temizlik; hafta hafta takvim.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 7,
+   "slug": "green-pool-fix-prevent",
+   "baslik": "Green Pool on Arrival? How to Fix It and Prevent It",
+   "hedef_arama": "green pool fix Turkey villa",
+   "icerik": "Kimyasal denge, filtre, kis kapatma, haftalik bakim. Guvenlik: kimyasallari karistirma uyarisi.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 8,
+   "slug": "air-conditioning-service-before-summer",
+   "baslik": "Air Conditioning Service Before Summer",
+   "hedef_arama": "air conditioning service Dalaman",
+   "icerik": "Filtre, gaz, dis unite, inverter; servis ne zaman.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 10,
+   "slug": "villa-garden-care-mediterranean",
+   "baslik": "Garden Care in a Mediterranean Climate",
+   "hedef_arama": "villa garden care Gocek",
+   "icerik": "Kurakliga dayanikli bitkiler, sulama, kis budamasi.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 12,
+   "slug": "dalaman-gocek-fethiye-dalyan-holiday-home",
+   "baslik": "Dalaman, Gocek, Fethiye or Dalyan: Living With a Holiday Home in Each",
+   "hedef_arama": "holiday home Dalaman",
+   "icerik": "Bolge bolge iklim, nem, ulasim, bakim ihtiyaclari.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 13,
+   "slug": "roof-terrace-waterproofing-turkey",
+   "baslik": "Flat Roof and Roof Terrace Leaks: Waterproofing a Turkish Villa",
+   "hedef_arama": "roof terrace leak Turkey",
+   "icerik": "Membran, eğim, süzgeç, eski kaplama; kışın neden sızar; ne zaman yenilenir.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 14,
+   "slug": "securing-empty-villa-winter",
+   "baslik": "Keeping an Empty Villa Secure Over Winter",
+   "hedef_arama": "villa security Turkey winter",
+   "icerik": "Kilitler, panjurlar, alarm, kamera, ışık zamanlayıcı, anahtar güvenliği, düzenli kontrol. Marka/fiyat yok.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 15,
+   "slug": "villa-water-pump-tank-problems",
+   "baslik": "Low Water Pressure, Tanks and Pumps in Turkish Villas",
+   "hedef_arama": "water pump problems Turkey villa",
+   "icerik": "Hidrofor, depo, basınç, kireç, kışın donma; belirtiler ve bakım.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 16,
+   "slug": "high-electricity-bill-holiday-home",
+   "baslik": "Why Is the Electricity Bill So High on My Empty Villa?",
+   "hedef_arama": "high electricity bill Turkey holiday home",
+   "icerik": "Sayaç okuma, kaçak akım, termosifon, pompa, bekleme tüketimi; nasıl kontrol edilir. Tarife rakamı verme.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 17,
+   "slug": "solar-water-heater-maintenance",
+   "baslik": "Solar Water Heater Maintenance in Turkey",
+   "hedef_arama": "solar water heater Turkey maintenance",
+   "icerik": "Güneş enerjili termosifon: kireç, anot, panel temizliği, kışın bakım, sızıntı belirtileri.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 18,
+   "slug": "exterior-render-cracks-repair",
+   "baslik": "Cracks in Exterior Walls: When to Worry and How to Repair",
+   "hedef_arama": "render cracks villa Turkey",
+   "icerik": "Kılcal/yapısal çatlak ayrımı, nem bağlantısı, onarım ve boya; ne zaman mühendise danışılır.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 19,
+   "slug": "preparing-villa-for-rental-guests",
+   "baslik": "Preparing Your Villa for Rental Guests: A Changeover Checklist",
+   "hedef_arama": "villa changeover checklist",
+   "icerik": "Temizlik, çarşaf, havuz, klima, güvenlik, misafir bilgi dosyası. Ruhsat/vergi kuralı yazacaksan doğrula.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 20,
+   "slug": "villa-kitchen-renovation-turkey",
+   "baslik": "Renovating a Villa Kitchen in Turkey: What to Plan",
+   "hedef_arama": "kitchen renovation Turkey villa",
+   "icerik": "Ölçü, dolap malzemesi (nem), tezgah, elektrik/tesisat, süreç. Fiyat yok.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 21,
+   "slug": "villa-bathroom-renovation-turkey",
+   "baslik": "Bathroom Renovation in a Turkish Holiday Home",
+   "hedef_arama": "bathroom renovation Turkey",
+   "icerik": "Su yalıtımı, eğim, havalandırma, seramik, tesisat; nem önleme.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 22,
+   "slug": "winter-storm-damage-villa",
+   "baslik": "After the Storm: Checking Your Villa for Winter Storm Damage",
+   "hedef_arama": "storm damage villa Turkey",
+   "icerik": "Çatı kiremidi, oluk, ağaç dalları, su baskını, elektrik; fotoğrafla belgeleme, sigorta için not.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 23,
+   "slug": "heating-a-villa-in-winter-turkey",
+   "baslik": "Heating a Turkish Villa in Winter: Options Compared",
+   "hedef_arama": "heating villa Turkey winter",
+   "icerik": "Klima ısıtma modu, soba, elektrikli ısıtıcı, yerden ısıtma; nem ve güvenlik. Fiyat yok.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 24,
+   "slug": "insulating-an-older-villa",
+   "baslik": "Insulating an Older Villa: Walls, Roof and Windows",
+   "hedef_arama": "villa insulation Turkey",
+   "icerik": "Mantolama, çatı yalıtımı, çift cam, ısı köprüleri; kış nemine etkisi.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 25,
+   "slug": "hiring-tradesmen-in-turkey",
+   "baslik": "Hiring Builders and Tradesmen in Turkey: What to Check",
+   "hedef_arama": "hiring builder Turkey",
+   "icerik": "Yazılı teklif, kalem kalem fiyatlama, ödeme planı, fotoğraflı ilerleme, garanti sorusu. Genel tavsiye; hukuki iddia yok.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 26,
+   "slug": "buying-older-villa-renovation-checklist",
+   "baslik": "Buying an Older Villa? A Renovation Checklist",
+   "hedef_arama": "buying old villa Turkey renovation",
+   "icerik": "Çatı, nem, tesisat, elektrik, havuz, çatlaklar; alım öncesi kontrol. Hukuki konularda uzman öner.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 27,
+   "slug": "mosquitoes-and-pests-villa-garden",
+   "baslik": "Mosquitoes and Garden Pests Around Your Villa",
+   "hedef_arama": "mosquito prevention villa Turkey",
+   "icerik": "Durgun su, sineklik, bitkiler, bahçe düzeni; kimyasal kullanımında güvenlik.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 28,
+   "slug": "pool-pump-and-filter-basics",
+   "baslik": "Pool Pump and Filter Basics for Villa Owners",
+   "hedef_arama": "pool pump filter Turkey villa",
+   "icerik": "Kum filtre, ters yıkama, pompa sesi, sızıntı, kış kapatma.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 29,
+   "slug": "pergola-and-outdoor-shade",
+   "baslik": "Pergolas, Awnings and Shade for Your Villa Terrace",
+   "hedef_arama": "pergola villa Turkey",
+   "icerik": "Ahşap/alüminyum, rüzgâr, bakım, güneş; ruhsat konusu varsa doğrula.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 30,
+   "slug": "villa-cleaning-before-arrival",
+   "baslik": "Deep Cleaning Your Villa Before You Arrive",
+   "hedef_arama": "villa cleaning before arrival Turkey",
+   "icerik": "Kış tozu, küf, havalandırma, buzdolabı, su depoları, havuz; sıralı plan.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 31,
+   "slug": "electrical-safety-older-villa",
+   "baslik": "Electrical Safety in an Older Turkish Villa",
+   "hedef_arama": "electrical problems villa Turkey",
+   "icerik": "Kaçak akım rölesi, eski kablolama, nemli prizler, dış aydınlatma; ne zaman elektrikçi.",
+   "durum": "bekliyor"
+  },
+  {
+   "no": 32,
+   "slug": "keeping-wooden-doors-windows",
+   "baslik": "Wooden Doors and Windows: Sun, Salt and Swelling",
+   "hedef_arama": "wooden windows villa Turkey",
+   "icerik": "Şişme, çatlama, cila/boya, conta; tamir mi değişim mi.",
+   "durum": "bekliyor"
+  }
+ ],
+ "sosyal": [
+  {
+   "tarih": "2026-12-12",
+   "tur": "reel",
+   "konu": "Reel 1 (3D)",
+   "durum": "yayinda"
+  },
+  {
+   "tarih": "2026-12-13",
+   "tur": "reel",
+   "konu": "Reel 2 (3D)",
+   "durum": "yayinda"
+  },
+  {
+   "tarih": "2026-12-14",
+   "tur": "reel",
+   "konu": "Reel 3 (3D)",
+   "durum": "yayinda"
+  },
+  {
+   "tarih": "2026-12-17",
+   "tur": "reel",
+   "konu": "Reel 4 (3D) kis bakimi",
+   "durum": "yayinda"
+  },
+  {
+   "tarih": "2026-12-23",
+   "tur": "carousel",
+   "konu": "Blog 3: who looks after your villa",
+   "durum": "planlandi"
+  },
+  {
+   "tarih": "2026-12-26",
+   "tur": "carousel",
+   "konu": "Blog 2: damp and mould",
+   "durum": "planlandi"
+  }
+ ],
+ "bekleyen_kullanici_karari": [
+  "Google Flow AI once/sonra videosu (~/Downloads/RenewMyVilla-Flow-Once-Sonra.mp4): kullanici 'beklesin' dedi. Kullanici onaylamadan paylasma."
+ ]
 }
