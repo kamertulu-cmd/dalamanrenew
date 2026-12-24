@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://renewmyvilla.com/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -12,7 +12,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://renewmyvilla.com/tr/blog/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://renewmyvilla.com/ru/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://renewmyvilla.com/blog/"/>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -22,7 +22,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://renewmyvilla.com/tr/blog/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://renewmyvilla.com/ru/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://renewmyvilla.com/blog/"/>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -32,9 +32,39 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://renewmyvilla.com/tr/blog/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://renewmyvilla.com/ru/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://renewmyvilla.com/blog/"/>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://renewmyvilla.com/blog/renovating-villa-from-abroad/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://renewmyvilla.com/blog/renovating-villa-from-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://renewmyvilla.com/tr/blog/renovating-villa-from-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://renewmyvilla.com/ru/blog/renovating-villa-from-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://renewmyvilla.com/blog/renovating-villa-from-abroad/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://renewmyvilla.com/tr/blog/renovating-villa-from-abroad/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://renewmyvilla.com/blog/renovating-villa-from-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://renewmyvilla.com/tr/blog/renovating-villa-from-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://renewmyvilla.com/ru/blog/renovating-villa-from-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://renewmyvilla.com/blog/renovating-villa-from-abroad/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://renewmyvilla.com/ru/blog/renovating-villa-from-abroad/</loc>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://renewmyvilla.com/blog/renovating-villa-from-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://renewmyvilla.com/tr/blog/renovating-villa-from-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://renewmyvilla.com/ru/blog/renovating-villa-from-abroad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://renewmyvilla.com/blog/renovating-villa-from-abroad/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://renewmyvilla.com/blog/who-looks-after-your-villa-uk/</loc>
