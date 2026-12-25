@@ -1,0 +1,23 @@
+{
+ "image": "../../blog/img/dask-insurance.webp",
+ "slides": [
+  {"teal": true, "kick": "Villa owners in Turkey", "h1": "Do you know when your DASK expires?", "lead": "Turkey's compulsory earthquake insurance, explained for owners in the UK.", "img": true, "swipe": "Swipe →"},
+  {"kick": "The basics", "h2": "Compulsory, and only for a year", "items": [
+     ["Who needs it", "Homes registered on the title deed, foreign owners included"],
+     ["How long", "One year. Renew it before it expires"],
+     ["Where to buy", "Authorised insurers, their agencies and bank branches"]]},
+  {"kick": "Cover", "h2": "The building, not your things", "items": [
+     ["Covered", "Quake damage to the structure, plus fire, explosion, tsunami or landslide caused by it"],
+     ["Not covered", "Furniture, lost rent, burst pipes, storms, theft"],
+     ["Deductible", "2% of the insured amount on each claim"]]},
+  {"kick": "Checkpoints", "h2": "When you'll be asked for it", "items": [
+     ["Title deed transactions", "At the land registry office"],
+     ["Electricity and water", "Opening or transferring a subscription"],
+     ["Housing loans", "Banks ask for it before a mortgage"]]},
+  {"kick": "New since 5 Sept 2026", "h2": "Selling or buying?", "items": [
+     ["On a sale", "The seller's policy ends when the title is registered"],
+     ["The buyer", "Needs a policy in their own name"],
+     ["The seller", "Can apply for a refund of unused premium"]]},
+  {"teal": true, "kick": "From the UK", "h2": "Keep your UAVT code and tapu details handy", "lead": "Renewal can be done remotely. Make sure the reminder reaches you, and that someone local can check the villa after a tremor.", "cta": {"wa": "WhatsApp +90 850 308 06 53", "url": "Full guide: renewmyvilla.com/blog"}}
+ ]
+}
