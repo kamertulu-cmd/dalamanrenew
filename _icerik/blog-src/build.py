@@ -178,6 +178,14 @@ for P in POSTS:
         og = (f'<meta property="og:type" content="article">\n<meta property="og:title" content="{t["title"]}">\n<meta property="og:description" content="{t["desc"]}">\n'
               f'<meta property="og:url" content="{BASE}{v["pre"]}{path}">\n<meta property="og:image" content="{img}">\n<meta name="twitter:card" content="summary_large_image">\n')
         body = open(f"{SRC}/body_{P['slug']}_{lg}.html").read()
+        fm = re.search(r'<section class="faq">(.*?)</section>', body, re.S)
+        if fm:
+            qa = re.findall(r'<h3>(.*?)</h3>\s*<p>(.*?)</p>', fm.group(1), re.S)
+            strip = lambda x: re.sub(r'<[^>]+>', '', x).strip()
+            if qa:
+                ld += ('<script type="application/ld+json">\n' + json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": v['hl'],
+                       "mainEntity": [{"@type": "Question", "name": strip(q), "acceptedAnswer": {"@type": "Answer", "text": strip(a_)}} for q, a_ in qa]},
+                       ensure_ascii=False, separators=(",", ":")) + '\n</script>\n')
         html = head(lg, t['title'], t['desc'], path, og + ld) + nav(lg, path, t['wa']) + f'''
 <article>
   <p class="crumb"><a href="/{v['q']}">{v['home']}</a> › <a href="{v['pre']}/blog/">{v['nav'][3]}</a> › {t['crumb']}</p>
