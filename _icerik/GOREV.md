@@ -8,6 +8,11 @@ Bu klasör (`_icerik/`) GitHub Pages'te yayınlanmaz (alt çizgiyle başlayan kl
 - İletişim: WhatsApp +90 850 308 06 53, renewmyvilla@gmail.com. Instagram @renewmyvilla, Facebook sayfası "Renew My Villa".
 - Meta Business Suite: asset_id=1610960045424737, business_id=1610965562090852.
 
+## Kullanıcının onayladığı bilgiler (yazılarda kullanılabilir)
+- Teklifler sterlin, euro veya lira olarak verilebilir (kullanıcı 25 Aralık 2026'da onayladı).
+- Süreç: WhatsApp'tan fotoğraf/görüntülü görüşme → keşif → yazılı, kalem kalem İngilizce teklif → iş boyunca haftalık fotoğraf/video → görüntülü teslim.
+- Kış bakımı: belirli aralıklarla villa kontrolü ve her ziyaretten sonra tarihli fotoğraf raporu.
+
 ## Kurallar (her zaman)
 - Fiyat, müşteri yorumu, referans, tamamlanmış iş, sertifika, sigorta, garanti gibi kullanıcının söylemediği hiçbir iddia yazma. Rakam/tarih/kanun bilgisi yazacaksan önce web aramasıyla doğrula; doğrulayamadığını yazma.
 - 3D/Blender görselleri "3D animation" / "Illustration" diye etiketle; gerçek iş fotoğrafı gibi sunma. AI ile üretilmiş gerçekçi görsel/video kullanılmaz (kullanıcı ayrıca onaylamadıkça).
