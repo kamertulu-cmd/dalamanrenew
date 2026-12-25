@@ -34,10 +34,11 @@
   {
    "no": 9,
    "slug": "dask-earthquake-insurance-foreign-owners",
-   "baslik": "DASK Earthquake Insurance for Foreign Owners",
+   "baslik": "DASK Earthquake Insurance for Foreign Villa Owners",
    "hedef_arama": "DASK earthquake insurance foreigners",
    "icerik": "DASK nedir, zorunlu, her yil yenilenir, su/elektrik abonelikleri icin gerekir, nasil yenilenir. 2026 degisiklikleri (Resmi Gazete 21 Agustos 2026, No. 33347; 5 Eylul 2026'dan itibaren satista policenin aliciya gecmemesi) YAZMADAN ONCE web aramasiyla resmi kaynaktan (dask.gov.tr, Resmi Gazete) dogrula; dogrulanamazsa o kismi yazma.",
-   "durum": "bekliyor"
+   "durum": "yayinda",
+   "tarih": "2026-12-25"
   },
   {
    "no": 5,
@@ -291,6 +292,12 @@
    "tarih": "2026-12-24",
    "tur": "carousel",
    "konu": "Blog 11: renovating a villa from abroad",
+   "durum": "planlandi"
+  },
+  {
+   "tarih": "2026-12-25",
+   "tur": "carousel",
+   "konu": "Blog 9: DASK earthquake insurance",
    "durum": "planlandi"
   },
   {
