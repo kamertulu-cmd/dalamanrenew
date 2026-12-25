@@ -24,6 +24,7 @@ Bu klasör (`_icerik/`) GitHub Pages'te yayınlanmaz (alt çizgiyle başlayan kl
 3. Blog yazısı teknik adımlar:
    - `git clone --depth 1 https://github.com/kamertulu-cmd/dalamanrenew site` (salt okunur; push yok).
    - Önceki gövdelere (`_icerik/blog-src/body_*_en.html`) bakıp aynı HTML sınıflarıyla (`h2`, `h3`, `ul.check`, `div.box`) gövdeleri yaz: `_icerik/blog-src/body_<slug>_{en,tr,ru}.html`. İç linkler: EN `/blog/<slug>/`, TR `/tr/blog/<slug>/`, RU `/ru/blog/<slug>/`; her yazıda ilgili 1–2 eski yazıya link ver.
+   - HER yazının gövdesi "Kısa cevaplar" bölümüyle biter (kullanıcı 25 Aralık 2026'da istedi): `<section class="faq">` içinde `<h2>Quick answers</h2>` (TR "Kısa cevaplar", RU "Короткие ответы"), ardından 3–4 kez `<h3>soru?</h3><p>cevap</p>`. Sorular insanların Google'a/yapay zekâya yazacağı gibi tam cümle (yer adı veya "in Turkey" içersin), cevap 2 cümle, net ve doğrudan, yalnızca yazıda geçen doğrulanmış bilgi. build.py bu bölümden FAQPage yapılandırılmış verisini kendisi üretir. Örnek: `body_dask-earthquake-insurance-foreign-owners_en.html` sonu.
    - `posts_extra.py` sonuna `POSTS.append(dict(...))` (alanlar: crumb, by, title <60 karakter, h1, desc <155 karakter, alt, cap, wa, ctah, ctap, ctab, cdate, ch2, cp; date = bugün).
    - `build.py` içindeki üç dilin 'soon' metni: "A new guide every day. Next: ..." / "Her gün yeni bir rehber. Sıradaki: ..." / "Новая статья каждый день. Следующая: ..." ve takvimdeki bir sonraki konu.
    - Kapak: `blog/img/<kisa-ad>.webp`, 1600×900, <80 KB, her yazıya farklı. Tercih: Blender sahnesinden farklı açıyla kare (kullanıcının Mac'inde ~/Downloads/RenewMyVilla-reel*.blend; device_stage_files ile al; `pip install bpy --break-system-packages`; yeni bir yatay kamera ekle; Cycles CPU 32 örnek). Olmazsa carousel stiliyle tipografik kapak (HTML + playwright). Altyazıda "Illustration" yaz.
@@ -41,6 +42,9 @@ Bu klasör (`_icerik/`) GitHub Pages'te yayınlanmaz (alt çizgiyle başlayan kl
    - O gün için zaten zamanlanmış bir paylaşım varsa yenisini ekleme; carousel'i bir sonraki boş güne zamanla.
 6. `takvim.json`'u güncelle (blog: durum "yayinda", tarih = bugün; sosyal: tarih/konu/durum "planlandi") ve `_icerik/` değişiklikleriyle yükle.
 7. Geçici dosyaları sil, açtığın sekmeleri kapat. Kullanıcıya 3–5 satır Türkçe özet: yazının linki, zamanlanan paylaşım, Search Console durumu, varsa sorun ve yapması gereken tek şey. Pazartesileri ek olarak son 7 günün izlenme/takipçi özeti (posts/published_posts).
+
+## Aylık uzun soru kontrolü (her ayın 1'inde, günlük akıştan önce)
+Search Console → Performans → son 3 ay → Sorgular → "+ Filtre ekle" / "Yeni" → Sorgu → "Özel (normal ifade)" → `^(\S+\s+){7,}\S+$` (8 kelime ve üzeri sorgular). Gösterime göre sırala. Çok gösterim alıp az tıklanan her soru için: ilgili yazının "Kısa cevaplar" bölümüne o soruyu `<h3>` olarak ve altına 2 cümlelik net cevabı ekle (3 dilde), yoksa takvim.json'a yeni konu olarak ekle; build et, yayınla, Search Console'da o sayfa için dizine eklenmesini iste. "Veri yok" ise (site yeniyken normal) bunu özette tek satırla yaz ve geç. Bulunan soruları takvim.json'daki `uzun_sorular` listesine (tarih, soru, gösterim, tıklama, eklendiği sayfa) kaydet.
 
 ## Sorun olursa
 - Chrome bağlı değilse / Mac uyuyorsa: hiçbir şeyi yarım bırakma; kullanıcıya "Mac'i aç, Chrome açık kalsın" de ve dur.
