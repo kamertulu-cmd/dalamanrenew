@@ -1,0 +1,24 @@
+{
+ "image": "../../blog/img/villa-painting.webp",
+ "slides": [
+  {"teal": true, "kick": "Villa owners in Turkey", "h1": "Why do painting quotes differ so much?", "lead": "Same villa, three painters, three numbers. Here's what they are really pricing.", "img": true, "swipe": "Swipe →"},
+  {"kick": "Size & access", "h2": "It's not the bedrooms, it's the surface", "items": [
+     ["Square metres", "Walls, ceilings and their height, not the number of rooms"],
+     ["Detail work", "Shutters, railings, gates and frames take hours each"],
+     ["Height", "Two-storey walls and slopes need scaffolding or a tower"]]},
+  {"kick": "The biggest variable", "h2": "Preparation decides how long paint lasts", "items": [
+     ["Wash & scrape", "Clean the walls and remove flaking paint to a sound edge"],
+     ["Fill & treat", "Repair cracks, treat mould so it can't bleed through"],
+     ["Prime", "Bare render, patches and chalky old paint need primer"]]},
+  {"kick": "Under the paint", "h2": "Paint is not a repair", "items": [
+     ["Damp first", "Paint over a wet wall bubbles again, often within a winter"],
+     ["Cracks", "Wide or growing cracks need an engineer before filling"],
+     ["Wood & metal", "Sanding, rust removal and the right primer"]]},
+  {"kick": "Reading a quote", "h2": "Compare line by line, not totals", "check": true, "items": [
+     ["Each area listed separately"],
+     ["Preparation described"],
+     ["Paint products and number of coats named"],
+     ["Exclusions and KDV (VAT) stated"]]},
+  {"teal": true, "kick": "Planning to repaint?", "h2": "Send us photos for a written, itemised quote", "lead": "We visit, measure and check for damp and cracks. Quotes in English, in pounds, euros or lira.", "cta": {"wa": "WhatsApp +90 850 308 06 53", "url": "Full guide: renewmyvilla.com/blog"}}
+ ]
+}
