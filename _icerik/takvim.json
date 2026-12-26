@@ -46,7 +46,8 @@
    "baslik": "What Affects the Cost of Painting a Villa in Turkey?",
    "hedef_arama": "painting villa Turkey cost",
    "icerik": "Fiyati etkileyen kalemler (alan, yukseklik/iskele, yuzey hazirligi, nem/catlak onarimi, boya kalitesi, ic/dis), teklif nasil okunur, neye dikkat edilir. RAKAM VERME: kullanici fiyat bilgisi vermedi; 'ucretsiz teklif icin WhatsApp' ile bitir.",
-   "durum": "bekliyor"
+   "durum": "yayinda",
+   "tarih": "2026-12-26"
   },
   {
    "no": 6,
@@ -304,6 +305,12 @@
    "tarih": "2026-12-26",
    "tur": "carousel",
    "konu": "Blog 2: damp and mould",
+   "durum": "planlandi"
+  },
+  {
+   "tarih": "2026-12-27",
+   "tur": "carousel",
+   "konu": "Blog 5: cost of painting a villa",
    "durum": "planlandi"
   }
  ],
