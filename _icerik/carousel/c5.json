@@ -1,0 +1,23 @@
+{
+ "image": "../../blog/img/wooden-shutters.webp",
+ "slides": [
+  {"teal": true, "kick": "Villa owners in Turkey", "h1": "Tired shutters: repaint, repair or replace?", "lead": "Sun, rain and salt air work on them all year. Here's how to tell how bad it is.", "img": true, "swipe": "Swipe →"},
+  {"kick": "What goes wrong", "h2": "Sun, rain and salt each do damage", "items": [
+     ["Sun", "UV breaks down the wood surface, so clear varnish lifts and flakes"],
+     ["Rain", "Water gets in at joints, end grain and the bottom rail"],
+     ["Salt air", "Hinges and screws rust, so shutters sag and won't latch"]]},
+  {"kick": "Two quick checks", "h2": "Test before you decide", "items": [
+     ["Probe test", "Press a screwdriver into the bottom rail. Soft wood that breaks off short means rot"],
+     ["Tape test", "Press tape on the paint and pull. If paint comes off, it must be stripped first"]]},
+  {"kick": "Repaint or repair?", "h2": "Firm wood can usually be saved", "items": [
+     ["Repaint", "Worn finish, firm wood, tight joints: sand, fill, prime, two coats"],
+     ["Repair", "Damage in one area: splice new timber, new slats, new hinges"],
+     ["Never", "Paint over rot. The wood keeps decaying underneath"]]},
+  {"kick": "When to replace", "h2": "Sometimes new is the better buy", "check": true, "items": [
+     ["Rot through several joints"],
+     ["Frame warped, won't close"],
+     ["Many broken slats"],
+     ["Old repairs keep failing"]]},
+  {"teal": true, "kick": "Shutters looking tired?", "h2": "Send us photos for a written, itemised quote", "lead": "Include close-ups of the bottom rails and hinges. Quotes in English, in pounds, euros or lira.", "cta": {"wa": "WhatsApp +90 850 308 06 53", "url": "Full guide: renewmyvilla.com/blog"}}
+ ]
+}
