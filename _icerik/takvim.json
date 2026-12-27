@@ -55,7 +55,8 @@
    "baslik": "Wooden Shutters: Repair, Repaint or Replace?",
    "hedef_arama": "replace shutters Turkey",
    "icerik": "Gunes ve tuz hasari, belirtiler, bakim periyodu, ne zaman tamir / boya / degisim. Fiyat yok.",
-   "durum": "bekliyor"
+   "durum": "yayinda",
+   "tarih": "2026-12-27"
   },
   {
    "no": 4,
@@ -311,6 +312,12 @@
    "tarih": "2026-12-27",
    "tur": "carousel",
    "konu": "Blog 5: cost of painting a villa",
+   "durum": "planlandi"
+  },
+  {
+   "tarih": "2026-12-28",
+   "tur": "carousel",
+   "konu": "Blog 6: wooden shutters",
    "durum": "planlandi"
   }
  ],
