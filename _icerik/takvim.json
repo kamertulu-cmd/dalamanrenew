@@ -64,7 +64,8 @@
    "baslik": "Getting Your Villa Ready for the Season: A March-April Plan",
    "hedef_arama": "prepare villa for summer Turkey",
    "icerik": "Boya, havuz acilisi, klima servisi, bahce, temizlik; hafta hafta takvim.",
-   "durum": "bekliyor"
+   "durum": "yayinda",
+   "tarih": "2026-12-28"
   },
   {
    "no": 7,
@@ -318,6 +319,12 @@
    "tarih": "2026-12-28",
    "tur": "carousel",
    "konu": "Blog 6: wooden shutters",
+   "durum": "planlandi"
+  },
+  {
+   "tarih": "2026-12-29",
+   "tur": "carousel",
+   "konu": "Blog 4: season plan (March-April)",
    "durum": "planlandi"
   }
  ],
