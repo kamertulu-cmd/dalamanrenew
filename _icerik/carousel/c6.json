@@ -1,0 +1,24 @@
+{
+ "image": "../../blog/img/season-ready.webp",
+ "slides": [
+  {"teal": true, "kick": "Villa owners in Turkey", "h1": "Is your villa ready for the season?", "lead": "A March–April plan, in the order the jobs should be done.", "img": true, "swipe": "Swipe →"},
+  {"kick": "Early March", "h2": "Start with a post-winter check", "items": [
+     ["Roof and terrace", "Slipped tiles, blocked drains, stains on the ceilings below"],
+     ["Walls", "Damp patches, bubbling paint and new cracks, inside and out"],
+     ["Pool, garden, water", "Cover, irrigation, water tank, pump and solar heater"]]},
+  {"kick": "Mid-March", "h2": "Get quotes and book early", "items": [
+     ["Written quotes", "Ask for each job to be listed separately"],
+     ["Book dates", "Painters, pool and air conditioning engineers fill up as it warms"],
+     ["Wet weeks", "Indoor painting and repairs can still go ahead"]]},
+  {"kick": "Late March to April", "h2": "Outside work on dry days", "items": [
+     ["Exterior paint", "Walls must dry out first. Fix damp and cracks before painting"],
+     ["Garden", "Prune, weed and test the irrigation section by section"],
+     ["Holidays", "Bayram 8–11 March 2027 and 23 April: many suppliers close"]]},
+  {"kick": "2–3 weeks before you land", "h2": "Then open, test and clean", "check": true, "items": [
+     ["Open and balance the pool"],
+     ["Service the air conditioning"],
+     ["Flush taps, check the pump"],
+     ["Deep clean last"]]},
+  {"teal": true, "kick": "Want it ready before you land?", "h2": "We inspect, send dated photos and quote", "lead": "Written, itemised quotes in English, in pounds, euros or lira.", "cta": {"wa": "WhatsApp +90 850 308 06 53", "url": "Full guide: renewmyvilla.com/blog"}}
+ ]
+}
