@@ -55,3 +55,4 @@ Search Console → Performans → son 3 ay → Sorgular → "+ Filtre ekle" / "Y
 - Chrome bağlı değilse / Mac uyuyorsa: hiçbir şeyi yarım bırakma; kullanıcıya "Mac'i aç, Chrome açık kalsın" de ve dur.
 - GitHub/Meta/Google giriş isterse: şifre girme; kullanıcıya bildir ve dur.
 - Bir adım iki denemede olmuyorsa geç, özetinde yaz.
+- Meta "0 links remaining" / "Delete your link to finish posting" derse (aylık Facebook link kotası doldu; 29 Aralık 2026'da 8/8 kullanılmıştı, 1'inde sıfırlanır): açıklamada adres yerine "Full guide on our blog: link in our profile." yaz, Schedule'ın üstüne gelip açılan pencerede "Delete link"e bas (sadece taslaktaki link önizlemesini siler), sonra zamanla. Adres 6. slaytta zaten yazılı.
