@@ -1,0 +1,23 @@
+{
+ "image": "../../blog/img/green-pool.webp",
+ "slides": [
+  {"teal": true, "kick": "Villa owners in Turkey", "h1": "Arrived to a green pool?", "lead": "It can almost always be saved, usually without draining it.", "img": true, "swipe": "Swipe →"},
+  {"kick": "Why it happens", "h2": "Green water is almost always algae", "items": [
+     ["The chlorine ran out", "Sun breaks it down; rain, leaves and pollen use it up"],
+     ["The pump stopped", "A tripped switch or a timer reset by a power cut"],
+     ["Storms and high pH", "Rain brings in soil; at high pH chlorine works less well"]]},
+  {"kick": "First things first", "h2": "Stay out, clean out, get it moving", "items": [
+     ["No swimming", "Wait until you can clearly see the main drain"],
+     ["Remove debris", "Leaves, skimmer baskets and the pump strainer"],
+     ["Run the pump 24/7", "Backwash the filter whenever the pressure climbs"]]},
+  {"kick": "Then treat it", "h2": "Test, balance, shock, brush", "items": [
+     ["Bring pH into range", "The CDC recommends 7.0 to 7.8"],
+     ["Shock in the evening", "Dose from the label; test again the next morning"],
+     ["Brush and vacuum", "Daily brushing, then vacuum out the dead algae"]]},
+  {"teal": true, "kick": "Safety", "h2": "Never mix pool chemicals", "check": true, "items": [
+     ["One product at a time"],
+     ["Chemical into water, never water into chemical"],
+     ["Store sealed, dry, apart, away from children"]]},
+  {"teal": true, "kick": "Want it clear before you land?", "h2": "We check pools on winter visits", "lead": "Dated photo reports after each visit. Written, itemised quotes in English.", "cta": {"wa": "WhatsApp +90 850 308 06 53", "url": "Full guide: renewmyvilla.com/blog"}}
+ ]
+}
