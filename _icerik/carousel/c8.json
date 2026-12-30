@@ -1,0 +1,23 @@
+{
+ "image": "../../blog/img/ac-service.webp",
+ "slides": [
+  {"teal": true, "kick": "Villa owners in Turkey", "h1": "Is your air conditioning ready for summer?", "lead": "Book the service in spring, not in the first heatwave.", "img": true, "swipe": "Swipe →"},
+  {"kick": "What winter does", "h2": "Six months idle by the sea", "items": [
+     ["Dusty filters", "Less airflow, weaker cooling, harder work"],
+     ["Mould in the indoor unit", "That musty smell when you first switch on"],
+     ["Salt on the outdoor unit", "Plus leaves, mud and the odd wasp nest"]]},
+  {"kick": "Do it yourself", "h2": "Three safe checks", "items": [
+     ["Clean the indoor filters", "Power off first. Daikin advises about every 2 weeks in use"],
+     ["Clear the outdoor unit", "No plants or loungers against it, no pressure washer"],
+     ["Test run on cooling", "Note any error code and photograph the rating label"]]},
+  {"kick": "A proper service", "h2": "More than rinsing filters", "items": [
+     ["Coil, tray and fan cleaned", "Indoor and outdoor units"],
+     ["Condensate drain flushed", "So water stops dripping indoors"],
+     ["Pressures and joints checked", "Electrics, brackets and pipe insulation too"]]},
+  {"teal": true, "kick": "Regas every year?", "h2": "Refrigerant is not used up", "check": true, "items": [
+     ["Low gas means a leak"],
+     ["Find and fix it, then recharge"],
+     ["In Turkey the technician needs a qualification certificate"]]},
+  {"teal": true, "kick": "Want it ready before you land?", "h2": "We get villas ready for the season", "lead": "Send photos of your units and their labels on WhatsApp. Written, itemised quotes in English.", "cta": {"wa": "WhatsApp +90 850 308 06 53", "url": "Full guide: renewmyvilla.com/blog"}}
+ ]
+}
