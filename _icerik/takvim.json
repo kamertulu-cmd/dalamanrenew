@@ -82,7 +82,8 @@
    "baslik": "Air Conditioning Service Before Summer",
    "hedef_arama": "air conditioning service Dalaman",
    "icerik": "Filtre, gaz, dis unite, inverter; servis ne zaman.",
-   "durum": "bekliyor"
+   "durum": "yayinda",
+   "tarih": "2026-12-30"
   },
   {
    "no": 10,
@@ -332,6 +333,12 @@
    "tarih": "2026-12-30",
    "tur": "carousel",
    "konu": "Blog 7: green pool fix and prevent",
+   "durum": "planlandi"
+  },
+  {
+   "tarih": "2026-12-31",
+   "tur": "carousel",
+   "konu": "Blog 8: air conditioning service before summer",
    "durum": "planlandi"
   }
  ],
