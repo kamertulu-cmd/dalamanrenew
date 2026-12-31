@@ -1,0 +1,23 @@
+{
+ "image": "../../blog/img/villa-garden.webp",
+ "slides": [
+  {"teal": true, "kick": "Villa owners in Turkey", "h1": "Will your garden survive the summer without you?", "lead": "Wet winters, bone-dry summers. Plan for both.", "img": true, "swipe": "Swipe →"},
+  {"kick": "The climate", "h2": "Almost all the rain comes in winter", "items": [
+     ["December and January", "Over 200 mm of rain each month in Dalaman"],
+     ["July and August", "Only about 4–5 mm on average"],
+     ["The result", "Weeds run wild in spring, then everything relies on irrigation"]]},
+  {"kick": "Plant for the climate", "h2": "Easy plants for the coast", "items": [
+     ["Olive, lavender, rosemary", "Cope with long dry spells once established"],
+     ["Bougainvillea", "Loves heat, needs cutting back every spring"],
+     ["Oleander", "Tough, but poisonous: mind children and dogs"]]},
+  {"kick": "While you are away", "h2": "Drip irrigation on a timer", "items": [
+     ["Test every zone in spring", "Blocked drippers, split pipes, puddles"],
+     ["Clean the filter", "Sediment and lime block it"],
+     ["Check the timer", "New batteries, and reset after power cuts"]]},
+  {"teal": true, "kick": "Late winter and spring", "h2": "Pines, palms and pruning", "check": true, "items": [
+     ["White nests in pines: don't touch, keep dogs away in spring"],
+     ["Drooping palm crowns can mean red palm weevil"],
+     ["Prune olives February to April, on dry days"]]},
+  {"teal": true, "kick": "Want the garden looked after?", "h2": "We care for villa gardens all year", "lead": "Send a few photos on WhatsApp. Written, itemised quotes in English.", "cta": {"wa": "WhatsApp +90 850 308 06 53", "url": "Full guide: renewmyvilla.com/blog"}}
+ ]
+}
