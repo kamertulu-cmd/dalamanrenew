@@ -91,7 +91,8 @@
    "baslik": "Garden Care in a Mediterranean Climate",
    "hedef_arama": "villa garden care Gocek",
    "icerik": "Kurakliga dayanikli bitkiler, sulama, kis budamasi.",
-   "durum": "bekliyor"
+   "durum": "yayinda",
+   "tarih": "2026-12-31"
   },
   {
    "no": 12,
@@ -339,6 +340,12 @@
    "tarih": "2026-12-31",
    "tur": "carousel",
    "konu": "Blog 8: air conditioning service before summer",
+   "durum": "planlandi"
+  },
+  {
+   "tarih": "2027-01-01",
+   "tur": "carousel",
+   "konu": "Blog 10: villa garden care",
    "durum": "planlandi"
   }
  ],
