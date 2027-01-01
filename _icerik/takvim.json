@@ -100,7 +100,8 @@
    "baslik": "Dalaman, Gocek, Fethiye or Dalyan: Living With a Holiday Home in Each",
    "hedef_arama": "holiday home Dalaman",
    "icerik": "Bolge bolge iklim, nem, ulasim, bakim ihtiyaclari.",
-   "durum": "bekliyor"
+   "durum": "yayinda",
+   "tarih": "2027-01-01"
   },
   {
    "no": 13,
@@ -347,10 +348,22 @@
    "tur": "carousel",
    "konu": "Blog 10: villa garden care",
    "durum": "planlandi"
+  },
+  {
+   "tarih": "2027-01-02",
+   "tur": "carousel",
+   "konu": "Blog 12: Dalaman, Gocek, Fethiye, Dalyan compared",
+   "durum": "planlandi"
   }
  ],
  "bekleyen_kullanici_karari": [
   "Google Flow AI once/sonra videosu (~/Downloads/RenewMyVilla-Flow-Once-Sonra.mp4): kullanici 'beklesin' dedi. Kullanici onaylamadan paylasma."
  ],
- "uzun_sorular": []
+ "uzun_sorular": [],
+ "uzun_soru_kontrol": [
+  {
+   "tarih": "2027-01-01",
+   "sonuc": "Son 3 ayda 9 sorgu, en uzunu 5 kelime; 8+ kelimelik sorgu yok."
+  }
+ ]
 }
