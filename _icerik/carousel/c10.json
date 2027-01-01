@@ -1,0 +1,23 @@
+{
+ "image": "../../blog/img/villa-areas.webp",
+ "slides": [
+  {"teal": true, "kick": "Villa owners in Turkey", "h1": "Does your area change how your villa ages?", "lead": "Same coast, four very different kinds of upkeep.", "img": true, "swipe": "Swipe →"},
+  {"kick": "Dalaman", "h2": "Flat ground, open sun", "items": [
+     ["Water on flat plots", "Winter downpours pool against walls if drains and slopes are wrong"],
+     ["Strong sun", "South- and west-facing paint and wood wear faster"],
+     ["Easy access", "Vans, scaffolding and deliveries reach the house easily"]]},
+  {"kick": "Göcek", "h2": "Sea air, slopes and pine", "items": [
+     ["Salt air near the sea", "Rusts railings, hinges and AC outdoor units"],
+     ["Pine needles", "Block gutters and pool skimmers after storms"],
+     ["Summer fire sense", "No dry needles against walls or gas bottles"]]},
+  {"kick": "Fethiye", "h2": "Seafront, town and hills", "items": [
+     ["Seafront", "The same salt and wind as Göcek"],
+     ["Hillside villages", "Cooler, wetter winters: more condensation in a closed house"],
+     ["Older resale homes", "Check roofs, wiring and wooden shutters"]]},
+  {"teal": true, "kick": "Dalyan", "h2": "River, lake and humidity", "check": true, "items": [
+     ["Damp air lingers: air the house on every winter check"],
+     ["Mosquitoes in summer: screens, no standing water"],
+     ["Protected area: check rules before outside changes"]]},
+  {"teal": true, "kick": "Villa in one of these areas?", "h2": "We work across all four", "lead": "Send a few photos on WhatsApp. Written, itemised quotes in English.", "cta": {"wa": "WhatsApp +90 850 308 06 53", "url": "Full guide: renewmyvilla.com/blog"}}
+ ]
+}
