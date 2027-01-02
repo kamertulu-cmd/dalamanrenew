@@ -109,7 +109,8 @@
    "baslik": "Flat Roof and Roof Terrace Leaks: Waterproofing a Turkish Villa",
    "hedef_arama": "roof terrace leak Turkey",
    "icerik": "Membran, eğim, süzgeç, eski kaplama; kışın neden sızar; ne zaman yenilenir.",
-   "durum": "bekliyor"
+   "durum": "yayinda",
+   "tarih": "2027-01-02"
   },
   {
    "no": 14,
@@ -353,6 +354,12 @@
    "tarih": "2027-01-02",
    "tur": "carousel",
    "konu": "Blog 12: Dalaman, Gocek, Fethiye, Dalyan compared",
+   "durum": "planlandi"
+  },
+  {
+   "tarih": "2027-01-03",
+   "tur": "carousel",
+   "konu": "Blog 13: roof terrace leaks and waterproofing",
    "durum": "planlandi"
   }
  ],
