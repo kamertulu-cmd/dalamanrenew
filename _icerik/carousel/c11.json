@@ -1,0 +1,23 @@
+{
+ "image": "../../blog/img/roof-terrace.webp",
+ "slides": [
+  {"teal": true, "kick": "Villa owners in Turkey", "h1": "Stain on the ceiling under your roof terrace?", "lead": "Why flat roofs leak in winter, and how to fix them properly.", "img": true, "swipe": "Swipe →"},
+  {"kick": "Why it leaks", "h2": "Winter rain finds the weak spots", "items": [
+     ["Standing water", "A roof laid too flat holds puddles after every storm"],
+     ["Blocked outlets", "Summer leaves and pine needles turn to mud in the first rain"],
+     ["Sun-damaged membrane", "Old bitumen cracks at corners, folds and laps"]]},
+  {"kick": "Under the tiles", "h2": "Tiles are not the waterproofing", "items": [
+     ["Sloped screed", "Turkish guidance: at least 2% towards the outlets"],
+     ["Membrane", "Bitumen sheet or liquid polyurethane, turned up every wall"],
+     ["Screed and tiles", "Protection on top, not the barrier itself"]]},
+  {"kick": "Find it first", "h2": "The stain is rarely under the hole", "items": [
+     ["Look after rain", "Where does water stand? Do the outlets drain?"],
+     ["Clear every outlet", "Pour water in and check it reaches the ground"],
+     ["Tap the tiles", "Hollow tiles and cracked sealant show where water gets in"]]},
+  {"teal": true, "kick": "Three ways to fix it", "h2": "Repair, coat or renew", "check": true, "items": [
+     ["Repair one detail if the rest of the roof is sound"],
+     ["Coat over tiles only if the roof drains and tiles are firm"],
+     ["Strip and renew when water ponds or leaks keep coming back"]]},
+  {"teal": true, "kick": "Leak under your roof terrace?", "h2": "Send us photos after rain", "lead": "We find where the water gets in and repair or renew the waterproofing. Written, itemised quotes in English.", "cta": {"wa": "WhatsApp +90 850 308 06 53", "url": "Full guide: renewmyvilla.com/blog"}}
+ ]
+}
